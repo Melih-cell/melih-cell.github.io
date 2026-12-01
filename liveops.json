@@ -1,7 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T00:59:00.000Z",
+  "updatedAt": "2026-12-01T14:00:00.000Z",
   "studioCatalog": [
+    {
+      "id": "seri",
+      "packageName": "com.melihdokuzlar.seri",
+      "nameTr": "Seri: Alışkanlık & Odak Takibi",
+      "nameEn": "Seri: Habit Tracker & Focus",
+      "taglineTr": "Günlük seri zinciri, Pomodoro odak sayacı ve detaylı istatistikler.",
+      "taglineEn": "Daily habit streaks, Pomodoro focus timer and progress analytics.",
+      "badgeTr": "Alışkanlık",
+      "badgeEn": "Habits",
+      "iconEmoji": "🔥",
+      "accentColor": "#7C5CFF",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri",
+      "isLive": true
+    },
     {
       "id": "snapmind",
       "packageName": "com.melih.snapmind",
@@ -14,6 +28,20 @@
       "iconEmoji": "🧠",
       "accentColor": "#38BDF8",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.melih.snapmind",
+      "isLive": true
+    },
+    {
+      "id": "wallify",
+      "packageName": "com.velocestudio.wallify",
+      "nameTr": "Wallify Studio: 4K & 3D Duvar Kağıtları",
+      "nameEn": "Wallify Studio: 4K & 3D Wallpapers",
+      "taglineTr": "Editoryal 9:16 4K koleksiyonlar, Rehberli AI Stüdyo, 3D Jiroskop Paralaks ve ekran çiftleri.",
+      "taglineEn": "Editorial 9:16 4K packs, Guided AI Studio, 3D Gyro Parallax & matched screen pairs.",
+      "badgeTr": "Duvar Kağıdı",
+      "badgeEn": "Wallpapers",
+      "iconEmoji": "🖼️",
+      "accentColor": "#A855F7",
+      "storeUrl": "https://play.google.com/store/apps/details?id=com.velocestudio.wallify",
       "isLive": true
     },
     {
@@ -59,34 +87,6 @@
       "isLive": true
     },
     {
-      "id": "wallify",
-      "packageName": "com.velocestudio.wallify",
-      "nameTr": "Wallify Studio: 4K & 3D Duvar Kağıtları",
-      "nameEn": "Wallify Studio: 4K & 3D Wallpapers",
-      "taglineTr": "Editoryal 9:16 4K koleksiyonlar, Rehberli AI Stüdyo, 3D Jiroskop Paralaks ve ekran çiftleri.",
-      "taglineEn": "Editorial 9:16 4K packs, Guided AI Studio, 3D Gyro Parallax & matched screen pairs.",
-      "badgeTr": "Yakında",
-      "badgeEn": "Coming Soon",
-      "iconEmoji": "🖼️",
-      "accentColor": "#A855F7",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.velocestudio.wallify",
-      "isLive": false
-    },
-    {
-      "id": "seri",
-      "packageName": "com.melihdokuzlar.seri",
-      "nameTr": "Seri: Alışkanlık & Odak Takibi",
-      "nameEn": "Seri: Habit Tracker & Focus",
-      "taglineTr": "Günlük seri zinciri, Pomodoro odak sayacı ve detaylı istatistikler.",
-      "taglineEn": "Daily habit streaks, Pomodoro focus timer and progress analytics.",
-      "badgeTr": "Alışkanlık",
-      "badgeEn": "Habits",
-      "iconEmoji": "🔥",
-      "accentColor": "#7C5CFF",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri",
-      "isLive": true
-    },
-    {
       "id": "kuryerota",
       "packageName": "com.kuryerota.app",
       "nameTr": "Kurye Rota: Paket & Navigasyon",
@@ -112,12 +112,13 @@
       "iconEmoji": "💘",
       "accentColor": "#FF4D6D",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim",
-      "isLive": false
+      "isLive": true
     }
   ],
   "apps": {
     "com.melih.snapmind": {
       "latestVersionCode": 10,
+      "latestVersionName": "1.2.5",
       "minSupportedVersionCode": 1,
       "ads": {
         "enabled": true,
@@ -125,15 +126,15 @@
         "interstitialCooldownSec": 180
       },
       "promoBanner": {
-        "enabled": true,
-        "id": "seri_v54_crosspromo_2026",
-        "titleTr": "Seri: Reklamsız Alışkanlık & Odak",
-        "titleEn": "Seri: Calm Habit & Focus Timer",
-        "subtitleTr": "70 günlük zincir, 3 Android widget ve 7 gün ücretsiz Seri Pro denemesi.",
-        "subtitleEn": "70-day streak grid, 3 Android widgets & 7-day free Seri Pro trial.",
-        "ctaTextTr": "Ücretsiz Dene",
-        "ctaTextEn": "Try Free",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
+        "enabled": false,
+        "id": "crosspromo_disabled_flagship_2026_12",
+        "titleTr": "",
+        "titleEn": "",
+        "subtitleTr": "",
+        "subtitleEn": "",
+        "ctaTextTr": "İncele",
+        "ctaTextEn": "Explore",
+        "targetUrl": ""
       },
       "crossPromo": {
         "enabled": true
@@ -169,14 +170,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "seri_v54_crosspromo_2026",
-        "titleTr": "Seri: Reklamsız Alışkanlık & Odak",
-        "titleEn": "Seri: Calm Habit & Focus Timer",
-        "subtitleTr": "70 günlük zincir, 3 Android widget ve 7 gün ücretsiz Seri Pro denemesi.",
-        "subtitleEn": "70-day streak grid, 3 Android widgets & 7-day free Seri Pro trial.",
-        "ctaTextTr": "Ücretsiz Dene",
-        "ctaTextEn": "Try Free",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
+        "id": "crosspromo_snapmind_2026_12",
+        "titleTr": "SnapMind: Ekran Görüntüsü OCR",
+        "titleEn": "SnapMind: Offline Screenshot OCR",
+        "subtitleTr": "Ekran görüntülerinden ve fotoğraflardan cihaz içi anında metin çıkar, ara ve düzenle.",
+        "subtitleEn": "Extract text from screenshots and photos offline on-device with instant search and notes.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.snapmind"
       },
       "crossPromo": {
         "enabled": true
@@ -192,13 +193,13 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "seri_v54_crosspromo_2026",
-        "titleTr": "Seri: Reklamsız Alışkanlık & Odak",
-        "titleEn": "Seri: Calm Habit & Focus Timer",
-        "subtitleTr": "70 günlük zincir, 3 Android widget ve 7 gün ücretsiz Seri Pro denemesi.",
-        "subtitleEn": "70-day streak grid, 3 Android widgets & 7-day free Seri Pro trial.",
-        "ctaTextTr": "Ücretsiz Dene",
-        "ctaTextEn": "Try Free",
+        "id": "crosspromo_seri_2026_12",
+        "titleTr": "Seri: Alışkanlık & Odak Takibi",
+        "titleEn": "Seri: Habit & Focus Timer",
+        "subtitleTr": "Günlük seri zinciri, Pomodoro odak sayacı ve temiz istatistiklerle düzenini koru.",
+        "subtitleEn": "Build daily habit streaks with a calm Pomodoro focus timer and clear progress analytics.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
         "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
       },
       "crossPromo": {
@@ -208,7 +209,10 @@
     },
     "com.gotikgames.kizilkatedral": {
       "latestVersionCode": 4,
+      "latestVersionName": "1.0.3",
       "minSupportedVersionCode": 1,
+      "pendingVersionCode": 5,
+      "pendingVersionName": "1.0.4",
       "ads": {
         "enabled": true,
         "interstitialEveryN": 1,
@@ -216,14 +220,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "seri_v54_crosspromo_2026",
-        "titleTr": "Seri: Reklamsız Alışkanlık & Odak",
-        "titleEn": "Seri: Calm Habit & Focus Timer",
-        "subtitleTr": "70 günlük zincir, 3 Android widget ve 7 gün ücretsiz Seri Pro denemesi.",
-        "subtitleEn": "70-day streak grid, 3 Android widgets & 7-day free Seri Pro trial.",
-        "ctaTextTr": "Ücretsiz Dene",
-        "ctaTextEn": "Try Free",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
+        "id": "crosspromo_snapmind_2026_12",
+        "titleTr": "SnapMind: Ekran Görüntüsü OCR",
+        "titleEn": "SnapMind: Offline Screenshot OCR",
+        "subtitleTr": "Ekran görüntülerinden ve fotoğraflardan cihaz içi anında metin çıkar, ara ve düzenle.",
+        "subtitleEn": "Extract text from screenshots and photos offline on-device with instant search and notes.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.snapmind"
       },
       "crossPromo": {
         "enabled": true
@@ -266,6 +270,8 @@
       "latestVersionCode": 20,
       "latestVersionName": "5.4.0",
       "minSupportedVersionCode": 1,
+      "pendingVersionCode": 21,
+      "pendingVersionName": "5.5.0",
       "ads": {
         "enabled": true,
         "interstitialEveryN": 3,
@@ -273,7 +279,7 @@
       },
       "promoBanner": {
         "enabled": false,
-        "id": "welcome_2026",
+        "id": "crosspromo_disabled_flagship_2026_12",
         "titleTr": "",
         "titleEn": "",
         "subtitleTr": "",
@@ -350,7 +356,7 @@
       "pendingVersionName": "3.0.0"
     },
     "com.velocestudio.wallify": {
-      "latestVersionCode": 1,
+      "latestVersionCode": 2,
       "latestVersionName": "3.0.0",
       "minSupportedVersionCode": 1,
       "aiProxyUrl": "https://lhtehujkxrgexihlmngr.supabase.co/functions/v1/wallify-ai-proxy",
@@ -363,15 +369,15 @@
         "interstitialCooldownSec": 180
       },
       "promoBanner": {
-        "enabled": false,
-        "id": "welcome_v3",
-        "titleTr": "",
-        "titleEn": "",
-        "subtitleTr": "",
-        "subtitleEn": "",
-        "ctaTextTr": "İncele",
-        "ctaTextEn": "Explore",
-        "targetUrl": ""
+        "enabled": true,
+        "id": "crosspromo_seri_2026_12",
+        "titleTr": "Seri: Alışkanlık & Odak Takibi",
+        "titleEn": "Seri: Habit & Focus Timer",
+        "subtitleTr": "Günlük seri zinciri, Pomodoro odak sayacı ve temiz istatistiklerle düzenini koru.",
+        "subtitleEn": "Build daily habit streaks with a calm Pomodoro focus timer and clear progress analytics.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
       },
       "crossPromo": {
         "enabled": true

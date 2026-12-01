@@ -21,27 +21,35 @@
   <div class="wrap">
     <p style="margin-bottom:16px;"><a href="/">&larr; Veloce Labs Home</a></p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective Date: November 20, 2026 &bull; Developer: Veloce Labs (Melih Dokuzlar)</p>
-    <p>This Privacy Policy applies to all live mobile applications and games published by <strong>Veloce Labs</strong> on Google Play, including <em>Vela: Meet &amp; Real Chat</em>, <em>Seri: Habit Tracker &amp; Focus</em>, <em>Wallify: HD &amp; 4K Wallpapers</em>, <em>LumiaWalls: AMOLED &amp; 8K Stüdyo</em>, <em>Bilgi Arenası: Bilgi Yarışması</em>, <em>Kızıl Katedral: Aksiyon RPG</em>, and <em>SnapMind: Image to Text &amp; OCR</em>. For <strong>Vela: Meet &amp; Real Chat</strong> (<code>com.melih.kivilcim</code>), also see our dedicated <a href="https://melih-cell.github.io/kivilcim-privacy.html">Vela Privacy Policy &amp; UGC Terms</a>, <a href="https://melih-cell.github.io/kivilcim-child-safety.html">Vela Child Safety Standards (CSAE)</a>, and <a href="https://melih-cell.github.io/kivilcim-delete-account.html">Vela Account Deletion</a> pages.</p>
-    <h2>1. Information Collection and Use</h2>
-    <p>Most app data (such as preferences, game progress, habits, notes, OCR text recognition via on-device Google ML Kit, and custom wallpapers) is stored locally on your device. We do not sell your personal information.</p>
+    <p class="meta">Effective Date: December 1, 2026 &bull; Developer: Veloce Labs (Melih Dokuzlar)</p>
+    <p>This Privacy Policy applies to all mobile applications and games published by <strong>Veloce Labs</strong> on Google Play, including <em>Seri: Habit Tracker &amp; Focus</em> (<code>com.melihdokuzlar.seri</code>), <em>SnapMind: Image to Text &amp; OCR</em> (<code>com.melih.snapmind</code>), <em>Wallify Studio: 4K &amp; 3D Wallpapers</em> (<code>com.velocestudio.wallify</code>), <em>LumiaWalls 4K: AMOLED Studio</em> (<code>com.melih.lumiawalls</code>), <em>Bilgi Arenası: Trivia Leagues</em> (<code>com.melih.bilgiarenasi</code>), <em>Kızıl Katedral: Aksiyon RPG</em> (<code>com.gotikgames.kizilkatedral</code>), and <em>Vela: Meet &amp; Real Chat</em> (<code>com.melih.kivilcim</code>). For <strong>Vela: Meet &amp; Real Chat</strong>, also see our dedicated <a href="https://melih-cell.github.io/kivilcim-privacy.html">Vela Privacy Policy &amp; UGC Terms</a>, <a href="https://melih-cell.github.io/kivilcim-child-safety.html">Vela Child Safety Standards (CSAE)</a>, and <a href="https://melih-cell.github.io/kivilcim-delete-account.html">Vela Account Deletion</a> pages.</p>
+    <h2>1. Information Collection, Use &amp; Third-Party SDK Disclosures</h2>
+    <p>Most app data (such as preferences, game progress, habits, notes, on-device Google ML Kit OCR text extraction, and saved wallpapers) is stored locally on your device. All data transmitted off-device by our services or third-party SDKs is encrypted in transit using HTTPS/TLS. We do not sell your personal information.</p>
     <ul>
+      <li><strong>Advertising &amp; Google AdMob (Google Mobile Ads SDK):</strong> Ad-supported versions of our apps (including <em>Bilgi Arenası</em>, <em>Wallify Studio</em>, <em>LumiaWalls</em>, <em>Kızıl Katedral</em>, and optional rewarded ad placements) integrate <strong>Google AdMob</strong>. In accordance with Google Play Data Safety disclosures, Google Mobile Ads SDK may automatically collect and share the following data types with Google and its ad partners for <strong>Advertising or marketing</strong>, <strong>Analytics</strong>, and <strong>Fraud prevention, security, and compliance</strong>:
+        <ul>
+          <li><em>Device or other IDs:</em> Android Advertising ID (AAID) and App Set ID.</li>
+          <li><em>Approximate / Coarse Location:</em> Coarse geographic region derived from IP address or, where location permission is granted, coarse location APIs (per Google Mobile Ads SDK policy).</li>
+          <li><em>App Interactions:</em> Ad impressions, ad clicks, and in-app interaction telemetry needed for ad measurement and frequency capping.</li>
+          <li><em>Diagnostics:</em> Crash logs, latency, and SDK performance diagnostics.</li>
+        </ul>
+        In the EEA, UK, and Switzerland, ad personalization respects consent choices collected via <strong>Google User Messaging Platform (UMP / TCF v2.2)</strong>. You may reset or opt out of personalized ads anytime in Android <em>Settings &rarr; Google &rarr; Ads</em>.
+      </li>
       <li><strong>Optional Cloud Sync &amp; Social Features (Seri / Supabase):</strong> In <em>Seri</em>, if you opt into Cloud Sync, Partner Streaks, Shared Campfires, or Weekly Leagues, encrypted habit backups and anonymous/email authentication records are stored securely on <strong>Supabase</strong>. Public league and campfire cards only display your chosen display name, avatar emoji, and completion percentage &mdash; never your personal habit names or journal notes.</li>
-      <li><strong>Optional AI Habit Coach (Seri / Google Gemini):</strong> Only when you explicitly invoke Seri's AI Coach, your goal text is transmitted securely to our Supabase Edge Function to generate general habit and productivity suggestions via Google Gemini. Seri does not provide medical, clinical, or psychiatric advice.</li>
-      <li><strong>Advertising Identifiers:</strong> Free-tier versions of our apps use <strong>Google AdMob</strong> to display banner, interstitial, or opt-in rewarded advertisements (<em>Seri</em> uses opt-in rewarded ads only). Google AdMob may collect device identifiers (such as the Android Advertising ID), coarse location, and diagnostics for ad serving, fraud prevention, and consent management (Google UMP / TCF v2.2).</li>
-      <li><strong>In-App Purchases &amp; Subscriptions:</strong> All subscriptions and one-time purchases are processed securely through <strong>Google Play Billing</strong> (and optional server-side entitlement sync via <strong>RevenueCat</strong> / Supabase). We never access or store your credit card or banking details.</li>
+      <li><strong>Optional AI Features (Seri AI Coach &amp; Wallify Studio Guided AI):</strong> Only when you explicitly invoke Seri's AI Coach or Wallify Studio's preset-based Guided AI generator, your selected prompt/preset request is transmitted over HTTPS to our Supabase Edge Function proxy to generate family-safe text or artwork. Prompts are not sold or linked to ad profiles. Users can report any AI-generated item inside the app with one tap.</li>
+      <li><strong>In-App Purchases &amp; Subscriptions:</strong> All subscriptions and one-time purchases are processed exclusively through <strong>Google Play Billing</strong> (with optional server-side entitlement sync via <strong>RevenueCat</strong> / Supabase). We never access or store your credit card or banking details.</li>
       <li><strong>Crash Reporting &amp; Privacy-Safe Analytics:</strong> Apps may use Firebase Crashlytics &amp; Analytics, <strong>Sentry</strong> (PII-scrubbed crash reports), or <strong>PostHog EU</strong> (anonymous funnel metrics without personal habit titles or notes) to fix bugs and improve stability. In <em>Seri</em>, you can opt out of anonymous product analytics anytime under <em>Settings</em>.</li>
     </ul>
     <h2>2. Permissions</h2>
     <ul>
       <li><strong>Physical Activity / Step Counter (<code>ACTIVITY_RECOGNITION</code>, Optional in Seri):</strong> Requested only after prominent in-app disclosure if you create an automatic step-tracking habit. Reads only daily step count from the hardware sensor.</li>
-      <li><strong>Photos / Media / Camera (Optional):</strong> Used strictly on-device when you choose an image for OCR scanning (SnapMind) or apply/save a wallpaper (Wallify, LumiaWalls).</li>
-      <li><strong>Internet, Notifications &amp; Billing:</strong> Used to schedule reminders, sync optional cloud backups, process Google Play purchases, and display advertisements.</li>
+      <li><strong>Photos / Media / Camera (Optional):</strong> Used strictly on-device when you choose an image for offline OCR scanning (<em>SnapMind</em>) or save/apply a wallpaper (<em>Wallify Studio</em>, <em>LumiaWalls</em>).</li>
+      <li><strong>Internet, Notifications &amp; Billing:</strong> Used to schedule local reminders, sync optional cloud backups, process Google Play purchases, fetch remote configuration, and display advertisements.</li>
     </ul>
     <h2>3. Data Retention &amp; Deletion</h2>
     <p>Local application data can be deleted at any time by clearing the app's storage or uninstalling the application from your device. For <strong>Seri</strong> cloud accounts, you can permanently delete your account and all server-side data instantaneously inside the app (<em>Settings &rarr; Cloud Account &rarr; Permanently Delete Account &amp; Cloud Data</em>) or via our dedicated <a href="https://melih-cell.github.io/seri-delete-account.html">Seri Account &amp; Data Deletion page</a>. For any other Veloce Labs app, email <a href="mailto:melihdokuzlar71@gmail.com">melihdokuzlar71@gmail.com</a>.</p>
     <h2>4. Children's Privacy</h2>
-    <p>Our applications do not knowingly collect personally identifiable information from children under the age of 13. Users can reset or opt out of personalized advertising in their Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>).</p>
+    <p>Our applications are designed for general/adult audiences and do not knowingly collect personally identifiable information from children under the age of 13. Users can reset or opt out of personalized advertising in their Android device settings (<em>Settings &rarr; Google &rarr; Ads</em>).</p>
     <h2>5. Third-Party Privacy Policies</h2>
     <ul>
       <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Play Services, Gemini &amp; AdMob Privacy Policy</a></li>
@@ -50,7 +58,7 @@
       <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy and Security</a></li>
     </ul>
     <h2>6. Contact Us</h2>
-    <p>If you have any questions or data requests regarding this Privacy Policy, please contact us at: <a href="mailto:melihdokuzlar71@gmail.com">melihdokuzlar71@gmail.com</a>.</p>
+    <p>If you have any questions, privacy requests, or data deletion inquiries regarding Veloce Labs applications, contact us at: <a href="mailto:melihdokuzlar71@gmail.com">melihdokuzlar71@gmail.com</a>.</p>
   </div>
 </body>
 </html>
