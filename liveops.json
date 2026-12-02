@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T14:00:00.000Z",
+  "updatedAt": "2026-12-02T13:59:51.145Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -103,10 +103,10 @@
     {
       "id": "kivilcim",
       "packageName": "com.melih.kivilcim",
-      "nameTr": "Vela: Gerçek Tanışma & Sohbet",
-      "nameEn": "Vela: Meet & Real Chat",
-      "taglineTr": "Doğrulanmış 18+ profiller, 15 sn gerçek sesli mesajlar, buluşma davetleri ve ~3 km gizlilik.",
-      "taglineEn": "Verified 18+ profiles, 15s real voice notes, date invites, and privacy-first matching.",
+      "nameTr": "Vela: Sesli Tanışma, Meydan & AI Koç",
+      "nameEn": "Vela: Voice Dating, Pulse & AI Coach",
+      "taglineTr": "15 sn sesli tanıtımlar, canlı Meydan anketleri, AI Profil & Sohbet Koçu ve doğrulanmış 18+ profiller.",
+      "taglineEn": "15s voice intros, live Pulse polls & sparks, personal AI Profile & Chat Coach, and verified 18+ profiles.",
       "badgeTr": "Sosyal & Tanışma",
       "badgeEn": "Social & Dating",
       "iconEmoji": "💘",
@@ -126,15 +126,15 @@
         "interstitialCooldownSec": 180
       },
       "promoBanner": {
-        "enabled": false,
-        "id": "crosspromo_disabled_flagship_2026_12",
-        "titleTr": "",
-        "titleEn": "",
-        "subtitleTr": "",
-        "subtitleEn": "",
-        "ctaTextTr": "İncele",
-        "ctaTextEn": "Explore",
-        "targetUrl": ""
+        "enabled": true,
+        "id": "crosspromo_vela_v4_2026_12",
+        "titleTr": "Vela (18+): Sesli Tanışma, Meydan & AI Koç",
+        "titleEn": "Vela (18+): Voice Dating, Pulse & AI Coach",
+        "subtitleTr": "15 sn sesli tanıtımlar, canlı Meydan anketleri ve kişisel AI sohbet koçuyla doğrulanmış yetişkinlerle tanış.",
+        "subtitleEn": "Meet verified adults (18+) with 15s voice intros, live Pulse polls, and your personal AI profile & chat coach.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
       },
       "crossPromo": {
         "enabled": true
@@ -352,8 +352,8 @@
       "crossPromo": {
         "enabled": true
       },
-      "pendingVersionCode": 6,
-      "pendingVersionName": "3.0.0"
+      "pendingVersionCode": 7,
+      "pendingVersionName": "4.0.0"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
