@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T10:28:21.442Z",
+  "updatedAt": "2026-12-04T22:09:50.557Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -316,8 +316,8 @@
       }
     },
     "com.melih.kivilcim": {
-      "latestVersionCode": 3,
-      "latestVersionName": "1.1.1",
+      "latestVersionCode": 8,
+      "latestVersionName": "4.1.0",
       "minSupportedVersionCode": 1,
       "maintenanceMode": false,
       "maintenanceMessage": "",
@@ -351,9 +351,7 @@
       },
       "crossPromo": {
         "enabled": true
-      },
-      "pendingVersionCode": 8,
-      "pendingVersionName": "4.1.0"
+      }
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
