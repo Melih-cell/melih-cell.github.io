@@ -3,92 +3,460 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vela v3.0 — Gerçek Sesler, İltifat Notları & Doğrulanmış Profiller</title>
-  <meta name="description" content="Vela v3.0: Keşfet kartlarında 15 sn sesli tanıtım, Süper Beğeni iltifat notları, Kıvılcım buz kıran oyunu, 18+ canlı yüz doğrulama ve ~3 km konum gizliliği." />
+  <title>Vela v5.0.0 — Voice Dating, AI Vision Photo Studio &amp; Obsidian Dark-Luxe 2.0</title>
+  <meta name="description" content="Vela v5.0.0: Obsidian Dark-Luxe 2.0, AI Fotoğraf Stüdyosu (Gemini Vision) & Sesli Bio Sihirbazı, 15 sn sesli tanıtım, bulanıksız Yorumlu Beğeni, Günlük Vibe Check, 59 dilde anlık çeviri ve Güvenli Buluşma Paylaş." />
+  <link rel="canonical" href="https://melih-cell.github.io/vela" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vela v5.0 — Voice Dating &amp; AI Vision Photo Studio" />
+  <meta property="og:description" content="15s voice intros, AI Vision Photo Studio &amp; Voice Bio Wizard, Obsidian Dark-Luxe 2.0, unblurred Comment-Likes, 59-language instant translation &amp; 18+ face verification." />
+  <meta property="og:image" content="https://melih-cell.github.io/assets/vela/icon_512x512.png" />
+  <meta property="og:url" content="https://melih-cell.github.io/vela" />
+  <meta name="theme-color" content="#0A0A0F" />
   <style>
     :root {
-      --bg: #0D0B14;
-      --surface: #171323;
-      --card: #1F1930;
-      --border: rgba(255, 255, 255, 0.10);
-      --text: #F8FAFC;
-      --muted: #B6B2C8;
-      --coral: #FF4D6D;
-      --peach: #FB923C;
-      --gold: #F6C851;
-      --green: #34D399;
+      --obsidian-void: #0A0A0F;
+      --obsidian-surface: #13131C;
+      --obsidian-elevated: #1D1D2A;
+      --obsidian-high: #272738;
+      --velvet-plum: #23162D;
+      --glass-dark: rgba(16, 16, 24, 0.78);
+      --glass-stroke: rgba(255, 255, 255, 0.14);
+      --glass-stroke-soft: rgba(255, 255, 255, 0.08);
+      --text: #FAF8F5;
+      --muted: #B9B5CC;
+      --coral: #FF4B6E;
+      --coral-glow: #FF3366;
+      --rose: #FF8E53;
+      --gold: #FFB800;
+      --champagne: #F5D08A;
+      --verified: #1D9BF0;
+      --green: #2ECC71;
+      --purple: #9B51E0;
+      --superblue: #00C6FF;
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
-      background: radial-gradient(circle at top right, rgba(255,77,109,0.20), transparent 42%),
-                  radial-gradient(circle at bottom left, rgba(168,85,247,0.16), transparent 40%),
-                  var(--bg);
-      color: var(--text);
-      line-height: 1.55;
-      padding: 20px 18px 48px;
-    }
-    .wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px; }
-    header { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
-    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: #fff; }
-    .brand img { width: 48px; height: 48px; border-radius: 13px; box-shadow: 0 8px 24px rgba(255,77,109,0.35); }
-    .brand span { font-size: 1.45rem; font-weight: 800; letter-spacing: -0.02em; }
-    .lang-toggle { display: flex; gap: 8px; }
-    .lang-btn {
-      cursor: pointer; border-radius: 999px; border: 1px solid var(--border);
-      background: var(--surface); color: var(--muted); font-weight: 700; font-size: 0.84rem;
-      padding: 7px 14px;
-    }
-    .lang-btn.active { background: rgba(255,77,109,0.18); border-color: var(--coral); color: #fff; }
 
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background:
+        radial-gradient(ellipse 68% 48% at 92% 4%, rgba(255, 75, 110, 0.22), transparent 58%),
+        radial-gradient(ellipse 56% 42% at 6% 36%, rgba(155, 81, 224, 0.16), transparent 54%),
+        radial-gradient(ellipse 52% 40% at 82% 88%, rgba(255, 184, 0, 0.12), transparent 52%),
+        var(--obsidian-void);
+      color: var(--text);
+      line-height: 1.58;
+      padding: 20px 18px 56px;
+      min-height: 100vh;
+    }
+
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 32px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 12px 18px;
+      background: var(--glass-dark);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--glass-stroke);
+      border-radius: 999px;
+      position: sticky;
+      top: 12px;
+      z-index: 40;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      box-shadow: 0 8px 22px rgba(255, 75, 110, 0.38);
+    }
+    .brand-title {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .brand-title strong {
+      font-size: 1.38rem;
+      font-weight: 900;
+      letter-spacing: -0.025em;
+    }
+    .ver-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(255, 184, 0, 0.22), rgba(255, 75, 110, 0.22));
+      border: 1px solid rgba(245, 208, 138, 0.45);
+      color: var(--champagne);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .lang-toggle { display: flex; gap: 6px; }
+    .lang-btn {
+      cursor: pointer;
+      border-radius: 999px;
+      border: 1px solid var(--glass-stroke-soft);
+      background: var(--obsidian-elevated);
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 7px 14px;
+      transition: all 0.16s ease;
+    }
+    .lang-btn.active {
+      background: rgba(255, 75, 110, 0.2);
+      border-color: var(--coral);
+      color: #fff;
+    }
+
+    /* Smart Deep-Link / App Link Banner (?ref=, ?spark=, ?tab=) */
+    .deeplink-banner {
+      display: none;
+      background: linear-gradient(135deg, rgba(255, 75, 110, 0.20), rgba(35, 22, 45, 0.94) 55%, rgba(255, 184, 0, 0.14));
+      border: 1px solid rgba(245, 208, 138, 0.42);
+      border-radius: 26px;
+      padding: 24px 26px;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.52);
+      gap: 18px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+    .deeplink-banner.visible { display: flex; }
+    .dl-copy { max-width: 640px; display: flex; flex-direction: column; gap: 8px; }
+    .dl-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      width: fit-content;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 184, 0, 0.16);
+      border: 1px solid rgba(245, 208, 138, 0.46);
+      color: var(--champagne);
+    }
+    .dl-title { font-size: 1.38rem; font-weight: 900; letter-spacing: -0.02em; }
+    .dl-desc { font-size: 0.95rem; color: var(--muted); }
+    .ref-box {
+      display: none;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 6px;
+    }
+    .ref-box.visible { display: flex; }
+    .ref-code-pill {
+      font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      padding: 10px 18px;
+      border-radius: 14px;
+      background: rgba(10, 10, 15, 0.85);
+      border: 1px dashed rgba(245, 208, 138, 0.65);
+      color: var(--champagne);
+    }
+    .btn-copy {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: var(--obsidian-high);
+      color: var(--text);
+      font-weight: 800;
+      font-size: 0.88rem;
+      transition: transform 0.14s ease, border-color 0.14s ease;
+    }
+    .btn-copy:hover { transform: translateY(-1px); border-color: var(--champagne); }
+    .btn-copy.copied { background: rgba(46, 204, 113, 0.2); border-color: var(--green); color: #86EFAC; }
+    .dl-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+
+    /* Hero */
     .hero {
-      display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 28px; align-items: center;
-      background: linear-gradient(145deg, rgba(255,77,109,0.12), rgba(23,19,35,0.92));
-      border: 1px solid rgba(255,77,109,0.28); border-radius: 26px; padding: 32px;
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 32px;
+      align-items: center;
+      background:
+        linear-gradient(145deg, rgba(255, 75, 110, 0.12), rgba(19, 19, 28, 0.92) 48%, rgba(35, 22, 45, 0.90));
+      border: 1px solid rgba(255, 75, 110, 0.28);
+      border-radius: 30px;
+      padding: 36px;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+      position: relative;
+      overflow: hidden;
     }
-    @media (max-width: 820px) { .hero { grid-template-columns: 1fr; padding: 22px; } }
+    @media (max-width: 860px) {
+      .hero { grid-template-columns: 1fr; padding: 24px; }
+    }
+
     .pill {
-      display: inline-flex; align-items: center; gap: 6px; font-size: 0.78rem; font-weight: 800;
-      padding: 6px 12px; border-radius: 999px; margin-bottom: 14px;
-      background: rgba(52,211,153,0.14); border: 1px solid rgba(52,211,153,0.4); color: #6EE7B7;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      background: rgba(46, 204, 113, 0.14);
+      border: 1px solid rgba(46, 204, 113, 0.42);
+      color: #7EF0AE;
     }
-    h1 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.12; font-weight: 900; margin-bottom: 14px; letter-spacing: -0.02em; }
-    .lead { color: var(--muted); font-size: 1.05rem; margin-bottom: 22px; }
+
+    h1 {
+      font-size: clamp(2rem, 4.1vw, 3.15rem);
+      line-height: 1.1;
+      font-weight: 900;
+      margin-bottom: 16px;
+      letter-spacing: -0.028em;
+    }
+    .gradient-text {
+      background: linear-gradient(125deg, #FFFFFF 15%, var(--champagne) 58%, var(--coral) 96%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .lead {
+      color: var(--muted);
+      font-size: 1.04rem;
+      margin-bottom: 22px;
+      max-width: 60ch;
+    }
+
+    .chip-strip {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .chip {
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(29, 29, 42, 0.88);
+      border: 1px solid var(--glass-stroke);
+      color: var(--text);
+    }
+
     .cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
     .btn-primary {
-      display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: #fff; font-weight: 800;
-      padding: 14px 24px; border-radius: 999px;
-      background: linear-gradient(135deg, var(--coral), var(--peach));
-      box-shadow: 0 12px 30px rgba(255,77,109,0.38);
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.96rem;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--coral), var(--rose));
+      box-shadow: 0 14px 34px rgba(255, 75, 110, 0.40);
+      transition: transform 0.16s ease, box-shadow 0.16s ease;
     }
-    .btn-secondary {
-      display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text); font-weight: 700;
-      padding: 13px 20px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface);
-    }
-    .hero-shot { display: flex; justify-content: center; }
-    .hero-shot img { width: 100%; max-width: 290px; border-radius: 22px; border: 1px solid rgba(255,255,255,0.14); box-shadow: 0 22px 48px rgba(0,0,0,0.55); }
+    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(255, 75, 110, 0.52); }
 
-    .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
-    .f-card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px; }
-    .f-card h2 { font-size: 1.06rem; margin-bottom: 8px; color: #fff; }
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 700;
+      font-size: 0.94rem;
+      padding: 13px 22px;
+      border-radius: 999px;
+      border: 1px solid var(--glass-stroke);
+      background: var(--obsidian-elevated);
+      transition: border-color 0.16s ease;
+    }
+    .btn-secondary:hover { border-color: var(--champagne); }
+
+    .hero-shot {
+      display: flex;
+      justify-content: center;
+      position: relative;
+    }
+    .hero-shot::before {
+      content: "";
+      position: absolute;
+      inset: 12% 14%;
+      background: radial-gradient(circle, rgba(255, 75, 110, 0.38), rgba(255, 184, 0, 0.16), transparent 72%);
+      filter: blur(28px);
+      z-index: 0;
+    }
+    .hero-shot img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 295px;
+      border-radius: 26px;
+      border: 1px solid rgba(255, 255, 255, 0.20);
+      box-shadow: 0 26px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Section Headers */
+    .sec-head {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+    .sec-kicker {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--champagne);
+    }
+    .sec-head h2 {
+      font-size: clamp(1.45rem, 2.6vw, 2rem);
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    /* Multimodal AI Spotlight */
+    .spotlight {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 760px) { .spotlight { grid-template-columns: 1fr; } }
+    .spot-card {
+      background: linear-gradient(155deg, rgba(29, 29, 42, 0.96), rgba(35, 22, 45, 0.88));
+      border: 1px solid rgba(245, 208, 138, 0.28);
+      border-radius: 24px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .spot-tag {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--champagne);
+    }
+    .spot-card h3 { font-size: 1.26rem; font-weight: 800; }
+    .spot-card p { font-size: 0.94rem; color: var(--muted); }
+    .spot-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 4px;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+    .spot-list li::before {
+      content: "✦ ";
+      color: var(--coral);
+      font-weight: 900;
+    }
+
+    /* Features Grid */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 16px;
+    }
+    .f-card {
+      background: var(--obsidian-surface);
+      border: 1px solid var(--glass-stroke-soft);
+      border-radius: 22px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .f-card:hover { border-color: rgba(255, 75, 110, 0.38); transform: translateY(-2px); }
+    .f-card h3 { font-size: 1.06rem; font-weight: 800; color: var(--text); }
     .f-card p { font-size: 0.92rem; color: var(--muted); }
 
-    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
-    .gallery img { width: 100%; border-radius: 20px; border: 1px solid var(--border); }
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 22px;
+      border: 1px solid var(--glass-stroke);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Privacy Assurance Strip */
+    .trust-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      background: rgba(19, 19, 28, 0.85);
+      border: 1px solid rgba(29, 155, 240, 0.28);
+      border-radius: 24px;
+      padding: 22px;
+    }
+    .trust-item strong { display: block; font-size: 0.96rem; margin-bottom: 4px; color: var(--text); }
+    .trust-item span { font-size: 0.86rem; color: var(--muted); }
 
     footer {
-      border-top: 1px solid var(--border); padding-top: 22px; color: var(--muted); font-size: 0.88rem;
-      display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px;
+      border-top: 1px solid var(--glass-stroke-soft);
+      padding-top: 22px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
     }
-    footer a { color: #FCA5A5; text-decoration: none; margin-right: 16px; }
+    footer a { color: #FF99AD; text-decoration: none; margin-right: 16px; }
     footer a:hover { text-decoration: underline; }
+
+    /* Bilingual Display Switch */
     [data-lang="en"] { display: none; }
     body.en [data-lang="tr"] { display: none; }
     body.en [data-lang="en"] { display: block; }
-    span[data-lang="en"], a[data-lang="en"] { display: none; }
-    body.en span[data-lang="tr"], body.en a[data-lang="tr"] { display: none; }
+    span[data-lang="en"], a[data-lang="en"], li[data-lang="en"] { display: none; }
+    body.en span[data-lang="tr"], body.en a[data-lang="tr"], body.en li[data-lang="tr"] { display: none; }
     body.en span[data-lang="en"] { display: inline; }
     body.en a[data-lang="en"] { display: inline-flex; }
+    body.en li[data-lang="en"] { display: list-item; }
   </style>
 </head>
 <body>
@@ -96,75 +464,220 @@
     <header>
       <a class="brand" href="/">
         <img src="/assets/vela/icon_512x512.png" alt="Vela Icon" />
-        <span>Vela</span>
+        <span class="brand-title">
+          <strong>Vela</strong>
+          <span class="ver-tag">v5.0.0</span>
+        </span>
       </a>
-      <div class="lang-toggle">
-        <button class="lang-btn active" id="btnTr" onclick="setLang('tr')">TR</button>
-        <button class="lang-btn" id="btnEn" onclick="setLang('en')">EN</button>
+      <div class="header-actions">
+        <div class="lang-toggle">
+          <button class="lang-btn active" id="btnTr" type="button" onclick="setLang('tr')">TR</button>
+          <button class="lang-btn" id="btnEn" type="button" onclick="setLang('en')">EN</button>
+        </div>
       </div>
     </header>
+
+    <!-- Dynamic App Link / Deep Link Banner (?ref=VELA-XXXXXX, ?spark=<ID>, ?tab=...) -->
+    <section class="deeplink-banner" id="deepLinkBanner" aria-live="polite">
+      <div class="dl-copy">
+        <div class="dl-badge" id="dlBadge">VELA v5.0 APP LINK</div>
+        <div class="dl-title" id="dlTitle">Vela'da Aç</div>
+        <div class="dl-desc" id="dlDesc">Bağlantıyı doğrudan Vela uygulamasında açabilir veya Google Play'den indirerek hemen katılabilirsin.</div>
+        <div class="ref-box" id="refBox">
+          <span class="ref-code-pill" id="refCodeValue">VELA-000000</span>
+          <button class="btn-copy" id="btnCopyRef" type="button">
+            <span data-lang="tr">Kodu Kopyala</span>
+            <span data-lang="en">Copy Code</span>
+          </button>
+        </div>
+      </div>
+      <div class="dl-actions">
+        <a class="btn-primary" id="btnOpenInApp" href="https://play.google.com/store/apps/details?id=com.melih.kivilcim" rel="noopener">
+          <span data-lang="tr">Vela'da Aç</span>
+          <span data-lang="en">Open in Vela</span>
+        </a>
+        <a class="btn-secondary" href="https://play.google.com/store/apps/details?id=com.melih.kivilcim" target="_blank" rel="noopener">
+          <span data-lang="tr">Google Play'den İndir</span>
+          <span data-lang="en">Get on Google Play</span>
+        </a>
+      </div>
+    </section>
 
     <section class="hero">
       <div>
         <div class="pill">
-          <span data-lang="tr">✓ Vela 3.0 · 18+ Doğrulanmış Yetişkin Topluluğu · Bot Yok</span>
-          <span data-lang="en">✓ Vela 3.0 · 18+ Verified Adult Community · Zero Bots</span>
+          <span data-lang="tr">✦ Vela v5.0.0 · Obsidian Dark-Luxe 2.0 · 18+ Doğrulanmış Topluluk</span>
+          <span data-lang="en">✦ Vela v5.0.0 · Obsidian Dark-Luxe 2.0 · 18+ Verified Community</span>
         </div>
-        <h1 data-lang="tr">Sahte Profiller Olmadan Gerçek Sesler ve İlk Kıvılcım</h1>
-        <h1 data-lang="en">Hear Real Voices Before You Match Without Fake Bots</h1>
+        <h1 data-lang="tr">
+          <span class="gradient-text">Gerçek Sesler, AI Vision Fotoğraf Stüdyosu</span> ve Seçkin Eşleşmeler
+        </h1>
+        <h1 data-lang="en">
+          <span class="gradient-text">Real Voices, AI Vision Photo Studio</span> &amp; Intentional Matches
+        </h1>
         <p class="lead" data-lang="tr">
-          Vela 3.0; Keşfet kartlarında 15 saniyelik sesli tanıtımlar, Süper Beğeni iltifat notları, Kıvılcım buz kıran oyunu, İlişki Niyeti filtreleri, iki adımlı canlı yüz doğrulama ve ~3 km gizlilik kalkanıyla gerçek insanlarla güvenle tanışman için tasarlandı.
+          Vela v5.0.0; Obsidian Dark-Luxe 2.0 tasarımı, anlık AI Fotoğraf Stüdyosu &amp; Sesli Bio Sihirbazı, 15 saniyelik sesli tanıtımlar, bulanıksız Yorumlu Beğeniler, Günlük Vibe Check, 59 dilde cihaz içi çeviri ve Güvenli Buluşma Paylaş özellikleriyle tanışmayı bambaşka bir seviyeye taşıyor.
         </p>
         <p class="lead" data-lang="en">
-          Vela 3.0 brings 15-second Discover voice profile intros, Super Like compliment notes, interactive Spark icebreaker games, Relationship Intent filters, two-step live face verification, and a ~3 km privacy grid.
+          Vela v5.0.0 elevates modern 18+ dating with Obsidian Dark-Luxe 2.0, ephemeral AI Vision Photo Studio &amp; Voice Bio Wizard, 15s voice intros, unblurred Hinge Comment-Likes, Daily Vibe Check, instant 59-language translation, and Safe Date Share.
         </p>
+        <div class="chip-strip">
+          <span class="chip" data-lang="tr">📸 AI Fotoğraf Stüdyosu</span>
+          <span class="chip" data-lang="en">📸 AI Vision Photo Studio</span>
+          <span class="chip" data-lang="tr">🎙️ 15 sn Sesli Bio</span>
+          <span class="chip" data-lang="en">🎙️ 15s Voice Bio Wizard</span>
+          <span class="chip" data-lang="tr">💬 Bulanıksız Yorumlu Beğeni</span>
+          <span class="chip" data-lang="en">💬 Unblurred Comment-Likes</span>
+          <span class="chip" data-lang="tr">🌍 59 Dil Anlık Çeviri</span>
+          <span class="chip" data-lang="en">🌍 59-Lang Translate</span>
+        </div>
         <div class="cta-row">
           <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.melih.kivilcim" target="_blank" rel="noopener">
             <span data-lang="tr">Google Play'den İndir</span>
             <span data-lang="en">Get It on Google Play</span>
           </a>
           <a class="btn-secondary" href="/">
-            <span data-lang="tr">Veloce Labs Stüdyo</span>
-            <span data-lang="en">Veloce Labs Studio</span>
+            <span data-lang="tr">Veloce Studio</span>
+            <span data-lang="en">Veloce Studio</span>
           </a>
         </div>
       </div>
       <div class="hero-shot">
-        <img src="/assets/vela/phone_screenshot_1_discover.png" alt="Vela Discover Screen" />
+        <img src="/assets/vela/phone_screenshot_1_discover.png" alt="Vela v5.0.0 Obsidian Dark-Luxe 2.0 Discover Screen" />
       </div>
     </section>
 
-    <section class="features">
-      <div class="f-card">
-        <h2 data-lang="tr">🎙️ Keşfet'te 15 sn Sesli Tanıtım</h2>
-        <h2 data-lang="en">🎙️ 15s Discover Voice Intros</h2>
-        <p data-lang="tr">Daha eşleşmeden önce profil kartlarından karşı tarafın gerçek ses tonunu ve enerjisini dinle; sahte yazışmaları ele.</p>
-        <p data-lang="en">Hear someone's real voice directly on Discover cards before swiping, plus crisp 15-second voice notes inside chat.</p>
+    <section>
+      <div class="sec-head">
+        <span class="sec-kicker" data-lang="tr">v5.0.0 YENİ AMİRAL GEMİSİ</span>
+        <span class="sec-kicker" data-lang="en">NEW IN v5.0.0 FLAGSHIP</span>
+        <h2 data-lang="tr">Multimodal AI Stüdyo: Fotoğraflarını Görür, Sesini Dinler</h2>
+        <h2 data-lang="en">Multimodal AI Studio: Sees Your Photos, Hears Your Voice</h2>
       </div>
-      <div class="f-card">
-        <h2 data-lang="tr">✨ İltifat Notu &amp; Buz Kıran Oyunu</h2>
-        <h2 data-lang="en">✨ Super Like Notes &amp; Spark Games</h2>
-        <p data-lang="tr">Süper Beğeni ile özel iltifat notu gönder, sohbete Kıvılcım Buz Kıran Oyunu ve Kahve / Yürüyüş buluşma kartlarıyla başla.</p>
-        <p data-lang="en">Attach personal Compliment Notes to Super Likes and break the ice in chat with Spark Icebreaker Games and Date Planner cards.</p>
+      <div class="spotlight">
+        <article class="spot-card">
+          <span class="spot-tag" data-lang="tr">GEMINI VISION • SUNUCUDA SAKLANMAZ</span>
+          <span class="spot-tag" data-lang="en">GEMINI VISION • ZERO SERVER STORAGE</span>
+          <h3 data-lang="tr">📸 AI Fotoğraf Stüdyosu</h3>
+          <h3 data-lang="en">📸 AI Vision Photo Studio</h3>
+          <p data-lang="tr">
+            Fotoğraflarını anlık ve gizli biçimde değerlendirerek en güçlü kapak fotoğrafı sırasını önerir, ışık / doğallık / kadraj skorlarını gösterir ve her fotoğraf için özgün Hinge altyazısı yazar.
+          </p>
+          <p data-lang="en">
+            Evaluates your photos ephemerally in memory to rank your strongest cover order, score lighting, naturalness &amp; framing, and craft tailored Hinge photo captions in one tap.
+          </p>
+          <ul class="spot-list">
+            <li data-lang="tr">Tek dokunuşla en iyi kapak sırasını uygula (altyazılar otomatik taşınır)</li>
+            <li data-lang="en">1-tap Best Cover Order apply with automatic caption remapping</li>
+            <li data-lang="tr">Fotoğrafların asla veritabanına kaydedilmez veya loglanmaz</li>
+            <li data-lang="en">Photos are processed strictly in-memory — never stored or logged</li>
+          </ul>
+        </article>
+        <article class="spot-card">
+          <span class="spot-tag" data-lang="tr">GEMINI AUDIO • 15 SN SESLİ TANITIM</span>
+          <span class="spot-tag" data-lang="en">GEMINI AUDIO • 15S VOICE INTRO</span>
+          <h3 data-lang="tr">🎙️ Sesli Bio Sihirbazı</h3>
+          <h3 data-lang="en">🎙️ Voice Bio Wizard</h3>
+          <p data-lang="tr">
+            15 saniyelik sesli tanıtımındaki enerjiyi ve konuları yakalayarak Esprili, Samimi ve Net tonlarda 3 biyografi taslağı, 1 profil sorusu yanıtı ve 1 Açılış Sorusu üretir.
+          </p>
+          <p data-lang="en">
+            Listens to your 15-second Voice Intro to deliver a Voice Vibe Score, energy feedback, and 1-tap Witty, Warm &amp; Direct bio drafts plus a custom prompt answer and Opening Move.
+          </p>
+          <ul class="spot-list">
+            <li data-lang="tr">Mevcut sesli tanıtımını analiz et veya stüdyoda yeni kayıt al</li>
+            <li data-lang="en">Analyze your existing Voice Intro or record a fresh 15s clip inline</li>
+            <li data-lang="tr">Google Play AI şeffaflık rozeti ve tek dokunuşla çıktı bildirme</li>
+            <li data-lang="en">Explicit AI suggestion badges and 1-tap AI output reporting</li>
+          </ul>
+        </article>
       </div>
-      <div class="f-card">
-        <h2 data-lang="tr">🛡️ 2 Adımlı Yüz Doğrulama &amp; ~3 km Gizlilik</h2>
-        <h2 data-lang="en">🛡️ 18+ Live Face Check &amp; ~3 km Grid</h2>
-        <p data-lang="tr">Cihaz içi canlı yüz doğrulama ile mavi rozet kazan; ~3 km konum yuvarlama tam ev adresini daima gizli tutsun.</p>
-        <p data-lang="en">On-device head turn + smile liveness check earns your blue verified badge while ~3 km location rounding protects your exact address.</p>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <span class="sec-kicker" data-lang="tr">KATEGORİ LİDERİ DENEYİM</span>
+        <span class="sec-kicker" data-lang="en">CATEGORY-LEADING CRAFT</span>
+        <h2 data-lang="tr">Vela v5.0.0 ile Gelen Tüm Özellikler</h2>
+        <h2 data-lang="en">Everything Crafted into Vela v5.0.0</h2>
       </div>
-      <div class="f-card">
-        <h2 data-lang="tr">🔥 Niyet Filtresi, Seri &amp; Kurucu Ödülü</h2>
-        <h2 data-lang="en">🔥 Intent Filters, Streaks &amp; Bonuses</h2>
-        <p data-lang="tr">İlişki Niyeti rozetleriyle ne aradığını netleştir, günlük seri ödülleri topla ve VELA kodunla arkadaşını davet edip 24 saat Boost kazan.</p>
-        <p data-lang="en">Filter by Relationship Intent, claim Daily Check-in Streaks, and invite friends with your VELA code for a 24h Priority Boost.</p>
+      <div class="features">
+        <article class="f-card">
+          <h3 data-lang="tr">🖤 Obsidian Dark-Luxe 2.0 &amp; Sıcak Fildişi</h3>
+          <h3 data-lang="en">🖤 Obsidian Dark-Luxe 2.0 &amp; Warm-Ivory</h3>
+          <p data-lang="tr">Yüzen cam navigasyon, fotoğrafa uyumlu ortam ışığı, 3D kart fiziği, sonraki 3 kart ön yükleme ve Android 14–17 Predictive Back desteği.</p>
+          <p data-lang="en">Floating glass pill nav, photo-adaptive ambient glow, 3D deck physics, next-3-card zero-flicker prefetch, and Android 14–17 Predictive Back.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">💬 Hinge Yorumlu Beğeni &amp; 3 Profil Sorusu</h3>
+          <h3 data-lang="en">💬 Unblurred Comment-Likes &amp; 3 Prompts</h3>
+          <p data-lang="tr">Fotoğrafa veya profil sorusuna özel yorum bırakarak beğen (günde 3 ücretsiz). Gelen yorumlu beğeniler bulanıklaştırılmaz, sohbet bağlamla başlar.</p>
+          <p data-lang="en">Heart any photo or prompt with a personal note (3 free/day). Incoming Comment-Likes stay unblurred and carry right into chat.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">✨ Sana Özel Seçimler &amp; 4 Faktörlü Uyum</h3>
+          <h3 data-lang="en">✨ Daily Top Picks &amp; 4-Factor Match</h3>
+          <p data-lang="tr">Keşfet | Sana Özel sekmeleriyle her gün ilk seçim ücretsiz. İlgi alanları, ilişki niyeti, günlük vibe ve aktiflik skorlarını şeffaf biçimde gör.</p>
+          <p data-lang="en">Explore | For You daily curated Top Picks (first daily pick free) with transparent 4-factor compatibility breakdowns.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">🎙️ 15 sn Sesli Tanıtım &amp; Önce Ses</h3>
+          <h3 data-lang="en">🎙️ 15s Voice Intros &amp; Voice-First</h3>
+          <p data-lang="tr">Eşleşmeden önce Keşfet kartlarından gerçek ses tonunu dinle; Önce Ses moduyla sesleri dinledikçe fotoğrafları aç.</p>
+          <p data-lang="en">Hear real tone and energy directly on Discover cards before matching, or enable Voice-First mode to unlock photos as you listen.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">⚡ Meydan Canlı Akış &amp; Günlük Vibe Check</h3>
+          <h3 data-lang="en">⚡ Pulse Live Sparks &amp; Daily Vibe Check</h3>
+          <p data-lang="tr">Günün Vibe Check'ine katıl, Yakınımda / Ülke / Global akışlarda sesli kıvılcım veya A/B anket düellosu paylaş.</p>
+          <p data-lang="en">Join the Daily Vibe Check and share voice, text, or A/B poll sparks across Nearby, Country, and Global feeds.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">🌍 59 Dilde Anlık Cihaz İçi Çeviri</h3>
+          <h3 data-lang="en">🌍 59-Language Instant Translation</h3>
+          <p data-lang="tr">Biyografileri, profil sorularını, Meydan paylaşımlarını ve sohbet mesajlarını tek dokunuşla cihaz içinde 59 dilde anında çevir.</p>
+          <p data-lang="en">Translate bios, profile prompts, Pulse sparks, and chat messages instantaneously on-device across 59 languages.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">🛡️ 2 Adımlı Yüz Doğrulama &amp; Güvenli Buluşma</h3>
+          <h3 data-lang="en">🛡️ 2-Step Face Check &amp; Safe Date Share</h3>
+          <p data-lang="tr">Cihaz içi baş çevirme + gülümseme testiyle Mavi Tik &amp; Keşfet önceliği kazan; buluşma öncesi güvendiğin arkadaşlarınla Güvenli Buluşma Paylaş.</p>
+          <p data-lang="en">On-device head turn + smile liveness earns your Blue Check &amp; Discover priority; send private Safe Date Share check-ins to friends.</p>
+        </article>
+        <article class="f-card">
+          <h3 data-lang="tr">👑 Vela Gold &amp; 3 Gün Ücretsiz Deneme</h3>
+          <h3 data-lang="en">👑 Vela Gold &amp; 3-Day Free Trial</h3>
+          <p data-lang="tr">Sınırsız beğeni, anında Geri Alma, günde 30 AI Koç hakkı, 80+ ülkede Küresel Pasaport ve şeffaf 3 günlük deneme takvimi.</p>
+          <p data-lang="en">Unlimited likes, Rewinds, 30 daily AI Coach credits, Global Passport in 80+ countries, zero ads, and transparent 3-day trial assurance.</p>
+        </article>
       </div>
     </section>
 
     <section class="gallery">
-      <img src="/assets/vela/phone_screenshot_1_discover.png" alt="Discover Profiles" />
-      <img src="/assets/vela/phone_screenshot_2_verify.png" alt="Live Verification" />
-      <img src="/assets/vela/phone_screenshot_3_voice_chat.png" alt="Voice Notes and Date Planner" />
+      <img src="/assets/vela/phone_screenshot_1_discover.png" alt="Vela v5.0 Discover & Voice Intros" />
+      <img src="/assets/vela/phone_screenshot_2_verify.png" alt="Vela v5.0 Live Face Verification" />
+      <img src="/assets/vela/phone_screenshot_3_voice_chat.png" alt="Vela v5.0 Voice Chat & 59-Language Translation" />
+    </section>
+
+    <section class="trust-strip">
+      <div class="trust-item">
+        <strong data-lang="tr">🔒 Sıfır Fotoğraf &amp; Ses Saklama (AI)</strong>
+        <strong data-lang="en">🔒 Ephemeral Zero-Storage AI</strong>
+        <span data-lang="tr">AI Stüdyo fotoğrafları ve ses klipleri yalnızca bellek içinde işlenir, sunucuda tutulmaz.</span>
+        <span data-lang="en">AI Studio photos and voice clips are analyzed ephemerally in memory — never persisted.</span>
+      </div>
+      <div class="trust-item">
+        <strong data-lang="tr">📍 ~3 km Konum Gizliliği</strong>
+        <strong data-lang="en">📍 ~3 km Location Rounding</strong>
+        <span data-lang="tr">Tam ev adresin asla paylaşılmaz; tüm mesafe hesapları yaklaşık ızgara üzerinden yapılır.</span>
+        <span data-lang="en">Your exact address is never exposed; discovery runs on an approximate ~3 km grid.</span>
+      </div>
+      <div class="trust-item">
+        <strong data-lang="tr">🛡️ 18+ CSAE &amp; Tek Dokunuşla Hesap Silme</strong>
+        <strong data-lang="en">🛡️ 18+ CSAE Guard &amp; 1-Tap Deletion</strong>
+        <span data-lang="tr">Proaktif moderasyon, Gizli Mod, anında engelleme/bildirme ve kalıcı hesap silme.</span>
+        <span data-lang="en">Proactive UGC moderation, Incognito Mode, instant block/report, and permanent account deletion.</span>
+      </div>
     </section>
 
     <footer>
@@ -174,18 +687,221 @@
         <a href="/kivilcim-delete-account.html">Account Deletion</a>
         <a href="mailto:melihdokuzlar71@gmail.com">melihdokuzlar71@gmail.com</a>
       </div>
-      <div>© Veloce Labs</div>
+      <div>© Veloce Studio · Vela v5.0.0</div>
     </footer>
   </div>
+
   <script>
-    function setLang(l) {
-      document.body.classList.toggle('en', l === 'en');
-      document.getElementById('btnTr').classList.toggle('active', l === 'tr');
-      document.getElementById('btnEn').classList.toggle('active', l === 'en');
-    }
-    if ((navigator.language || '').toLowerCase().startsWith('en')) {
-      setLang('en');
-    }
+    (function () {
+      var PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.melih.kivilcim';
+      var currentLang = 'tr';
+      var activeState = null;
+
+      function normalizeRefCode(raw) {
+        if (!raw) return null;
+        var upper = String(raw).trim().toUpperCase().replace(/\s+/g, '');
+        if (/^VELA[A-Z0-9]{6}$/.test(upper)) {
+          upper = 'VELA-' + upper.slice(4);
+        }
+        return /^VELA-[A-Z0-9]{6}$/.test(upper) ? upper : null;
+      }
+
+      function sanitizeSparkId(raw) {
+        if (!raw) return null;
+        var cleaned = String(raw).trim();
+        return /^[A-Za-z0-9_-]{1,80}$/.test(cleaned) ? cleaned : null;
+      }
+
+      function sanitizeTab(raw) {
+        if (!raw) return null;
+        var t = String(raw).trim().toLowerCase();
+        var allowed = ['vibe', 'discover', 'meydan', 'matches', 'chat', 'profile'];
+        return allowed.indexOf(t) !== -1 ? t : null;
+      }
+
+      function buildAndroidIntentUrl(querySuffix) {
+        var fallback = encodeURIComponent(PLAY_STORE_URL);
+        return 'intent://melih-cell.github.io/vela' + querySuffix +
+          '#Intent;scheme=https;package=com.melih.kivilcim;S.browser_fallback_url=' + fallback + ';end';
+      }
+
+      function renderDeepLinkBanner() {
+        var banner = document.getElementById('deepLinkBanner');
+        if (!banner || !activeState) return;
+
+        var badgeEl = document.getElementById('dlBadge');
+        var titleEl = document.getElementById('dlTitle');
+        var descEl = document.getElementById('dlDesc');
+        var refBox = document.getElementById('refBox');
+        var refVal = document.getElementById('refCodeValue');
+        var openBtn = document.getElementById('btnOpenInApp');
+        var isEn = currentLang === 'en';
+
+        refBox.classList.remove('visible');
+
+        if (activeState.type === 'ref') {
+          badgeEl.textContent = isEn ? 'INVITE REWARD READY' : 'DAVET ÖDÜLÜN HAZIR';
+          titleEl.textContent = isEn
+            ? 'You were invited to Vela v5.0!'
+            : "Vela v5.0'a davet edildin!";
+          descEl.textContent = isEn
+            ? 'Open Vela to prefill your referral code for a 24h Priority Boost — or copy the code below and download from Google Play.'
+            : "24 saatlik Öncelikli Boost için davet kodunla Vela'yı açabilir ya da kodu kopyalayıp Google Play'den indirebilirsin.";
+          refVal.textContent = activeState.code;
+          refBox.classList.add('visible');
+          openBtn.href = buildAndroidIntentUrl('?ref=' + encodeURIComponent(activeState.code));
+        } else if (activeState.type === 'spark') {
+          badgeEl.textContent = isEn ? 'PULSE LIVE SPARK' : 'MEYDAN CANLI KIVILCIM';
+          titleEl.textContent = isEn
+            ? 'Jump straight into this Pulse Spark'
+            : 'Bu Meydan Kıvılcımına hemen katıl';
+          descEl.textContent = isEn
+            ? 'Open this Spark in Vela to listen, vote, and join the live conversation — or install Vela on Google Play.'
+            : "Dinlemek, oy vermek ve canlı sohbete katılmak için Kıvılcımı Vela'da aç veya Google Play'den indir.";
+          openBtn.href = buildAndroidIntentUrl('?spark=' + encodeURIComponent(activeState.sparkId));
+        } else if (activeState.type === 'tab') {
+          var tabLabels = {
+            vibe: {
+              trBadge: 'GÜNLÜK VIBE CHECK',
+              enBadge: 'DAILY VIBE CHECK',
+              trTitle: "Bugünkü Vibe Check'e Katıl",
+              enTitle: "Join Today's Daily Vibe Check",
+              trDesc: "Vela'da günün ruh halini seç ve seninle aynı frekanstaki eşleşmeleri anında gör.",
+              enDesc: 'Pick your vibe in Vela and discover matches tuned to your energy today.'
+            },
+            discover: {
+              trBadge: 'KEŞFET & SANA ÖZEL',
+              enBadge: 'DISCOVER & FOR YOU',
+              trTitle: "Vela Keşfet'i Aç",
+              enTitle: 'Open Vela Discover',
+              trDesc: '15 sn sesli tanıtımlar ve Sana Özel günlük seçimlerle hemen keşfetmeye başla.',
+              enDesc: 'Hear 15s voice intros and browse daily curated For You Top Picks.'
+            },
+            meydan: {
+              trBadge: 'MEYDAN CANLI AKIŞ',
+              enBadge: 'PULSE LIVE FEED',
+              trTitle: "Meydan'daki Canlı Kıvılcımları Gör",
+              enTitle: 'Explore Live Sparks on Pulse',
+              trDesc: 'Yakınımda, Ülke ve Global akışlarda sesli kıvılcımlara ve A/B anketlere katıl.',
+              enDesc: 'Join live voice sparks and A/B polls across Nearby, Country & Global feeds.'
+            },
+            matches: {
+              trBadge: 'EŞLEŞMELER & YORUMLU BEĞENİLER',
+              enBadge: 'MATCHES & COMMENT-LIKES',
+              trTitle: "Eşleşmelerini Vela'da Gör",
+              enTitle: 'View Your Matches in Vela',
+              trDesc: 'Bulanıksız Yorumlu Beğenileri incele ve tek dokunuşla sohbete başla.',
+              enDesc: 'Review unblurred Comment-Likes and start real conversations in one tap.'
+            },
+            chat: {
+              trBadge: '59 DİLDE ANLIK SOHBET',
+              enBadge: '59-LANGUAGE INSTANT CHAT',
+              trTitle: "Sohbetlerini Vela'da Aç",
+              enTitle: 'Open Your Chats in Vela',
+              trDesc: '59 dilde anlık cihaz içi çeviri, 15 sn sesli notlar ve Güvenli Buluşma Paylaş.',
+              enDesc: 'Chat freely with 59-language instant translation, 15s voice notes & Safe Date Share.'
+            },
+            profile: {
+              trBadge: 'PROFİL & AI FOTOĞRAF STÜDYOSU',
+              enBadge: 'PROFILE & AI PHOTO STUDIO',
+              trTitle: "AI Fotoğraf Stüdyosu'nu Aç",
+              enTitle: 'Open AI Vision Photo Studio',
+              trDesc: 'En iyi kapak fotoğrafını sırala ve 15 sn sesinden tek dokunuşla biyografi üret.',
+              enDesc: 'Rank your best cover photo and craft your bio from your 15s voice intro.'
+            }
+          };
+          var cfg = tabLabels[activeState.tab] || tabLabels.discover;
+          badgeEl.textContent = isEn ? cfg.enBadge : cfg.trBadge;
+          titleEl.textContent = isEn ? cfg.enTitle : cfg.trTitle;
+          descEl.textContent = isEn ? cfg.enDesc : cfg.trDesc;
+          openBtn.href = buildAndroidIntentUrl('?tab=' + encodeURIComponent(activeState.tab));
+        }
+
+        banner.classList.add('visible');
+      }
+
+      window.setLang = function (l) {
+        currentLang = l === 'en' ? 'en' : 'tr';
+        document.documentElement.lang = currentLang;
+        document.body.classList.toggle('en', currentLang === 'en');
+        var btnTr = document.getElementById('btnTr');
+        var btnEn = document.getElementById('btnEn');
+        if (btnTr) btnTr.classList.toggle('active', currentLang === 'tr');
+        if (btnEn) btnEn.classList.toggle('active', currentLang === 'en');
+        renderDeepLinkBanner();
+      };
+
+      var params = new URLSearchParams(window.location.search);
+      var refCode = normalizeRefCode(params.get('ref'));
+      var sparkId = sanitizeSparkId(params.get('spark'));
+      var tab = sanitizeTab(params.get('tab'));
+
+      if (refCode) {
+        activeState = { type: 'ref', code: refCode };
+      } else if (sparkId) {
+        activeState = { type: 'spark', sparkId: sparkId };
+      } else if (tab) {
+        activeState = { type: 'tab', tab: tab };
+      }
+
+      var copyBtn = document.getElementById('btnCopyRef');
+      if (copyBtn) {
+        copyBtn.addEventListener('click', function () {
+          if (!activeState || activeState.type !== 'ref') return;
+          var code = activeState.code;
+          var onCopied = function () {
+            copyBtn.classList.add('copied');
+            copyBtn.textContent = currentLang === 'en' ? 'Copied ✓' : 'Kopyalandı ✓';
+            setTimeout(function () {
+              copyBtn.classList.remove('copied');
+              copyBtn.innerHTML = '';
+              var trSpan = document.createElement('span');
+              trSpan.setAttribute('data-lang', 'tr');
+              trSpan.textContent = 'Kodu Kopyala';
+              var enSpan = document.createElement('span');
+              enSpan.setAttribute('data-lang', 'en');
+              enSpan.textContent = 'Copy Code';
+              copyBtn.appendChild(trSpan);
+              copyBtn.appendChild(enSpan);
+            }, 2200);
+          };
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(code).then(onCopied).catch(function () {
+              var ta = document.createElement('textarea');
+              ta.value = code;
+              ta.setAttribute('readonly', '');
+              ta.style.position = 'fixed';
+              ta.style.opacity = '0';
+              document.body.appendChild(ta);
+              ta.select();
+              try { document.execCommand('copy'); } catch (e) {}
+              document.body.removeChild(ta);
+              onCopied();
+            });
+          } else {
+            var ta = document.createElement('textarea');
+            ta.value = code;
+            ta.setAttribute('readonly', '');
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            document.body.removeChild(ta);
+            onCopied();
+          }
+        });
+      }
+
+      var langParam = (params.get('lang') || '').toLowerCase();
+      if (langParam === 'en' || langParam === 'tr') {
+        window.setLang(langParam);
+      } else if ((navigator.language || '').toLowerCase().startsWith('en')) {
+        window.setLang('en');
+      } else {
+        window.setLang('tr');
+      }
+    })();
   </script>
 </body>
 </html>

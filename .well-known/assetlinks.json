@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.melih.kivilcim",
+      "sha256_cert_fingerprints": [
+        "50:F1:F7:DE:A3:CF:9E:43:4B:2E:F3:4B:18:DE:A3:14:98:DF:0C:D2:2C:57:F0:E6:86:A4:66:71:E6:2B:DD:3D"
+      ]
+    }
+  }
+]
