@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T22:57:34.120Z",
+  "updatedAt": "2026-12-10T12:15:07.313Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -170,14 +170,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_snapmind_2026_12",
-        "titleTr": "SnapMind: Ekran Görüntüsü OCR",
-        "titleEn": "SnapMind: Offline Screenshot OCR",
-        "subtitleTr": "Ekran görüntülerinden ve fotoğraflardan cihaz içi anında metin çıkar, ara ve düzenle.",
-        "subtitleEn": "Extract text from screenshots and photos offline on-device with instant search and notes.",
+        "id": "crosspromo_vela_v5_lumiawalls_2026_12",
+        "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
+        "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
+        "subtitleTr": "Fotoğrafını AI ile sırala, DM ekran görüntüsüne anlık yanıt al, 15 sn sesli profiller & Meydan'ı keşfet.",
+        "subtitleEn": "Rank your best photos with AI, get instant DM reply ideas, hear 15s voice intros & join Voice Pulse.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.snapmind"
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
       },
       "crossPromo": {
         "enabled": true
@@ -278,15 +278,15 @@
         "interstitialCooldownSec": 180
       },
       "promoBanner": {
-        "enabled": false,
-        "id": "crosspromo_disabled_flagship_2026_12",
-        "titleTr": "",
-        "titleEn": "",
-        "subtitleTr": "",
-        "subtitleEn": "",
-        "ctaTextTr": "İncele",
-        "ctaTextEn": "Explore",
-        "targetUrl": ""
+        "enabled": true,
+        "id": "crosspromo_vela_v5_seri_2026_12",
+        "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
+        "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
+        "subtitleTr": "Günlük Vibe Check, AI Mesaj & Fotoğraf Koçu, 15 sn sesli tanıtımlar ve 59 dilde çeviriyle tanış.",
+        "subtitleEn": "Join Daily Vibe Check, get AI chat & photo coaching, hear 15s voice intros & translate 59 languages.",
+        "ctaTextTr": "Google Play'de Aç",
+        "ctaTextEn": "View on Google Play",
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
       },
       "crossPromo": {
         "enabled": true
@@ -316,8 +316,8 @@
       }
     },
     "com.melih.kivilcim": {
-      "latestVersionCode": 10,
-      "latestVersionName": "4.2.1",
+      "latestVersionCode": 12,
+      "latestVersionName": "5.0.0",
       "minSupportedVersionCode": 1,
       "maintenanceMode": false,
       "maintenanceMessage": "",
@@ -351,7 +351,9 @@
       },
       "crossPromo": {
         "enabled": true
-      }
+      },
+      "pendingVersionCode": 13,
+      "pendingVersionName": "5.0.1"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
@@ -368,14 +370,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_seri_2026_12",
-        "titleTr": "Seri: Alışkanlık & Odak Takibi",
-        "titleEn": "Seri: Habit & Focus Timer",
-        "subtitleTr": "Günlük seri zinciri, Pomodoro odak sayacı ve temiz istatistiklerle düzenini koru.",
-        "subtitleEn": "Build daily habit streaks with a calm Pomodoro focus timer and clear progress analytics.",
+        "id": "crosspromo_vela_v5_wallify_2026_12",
+        "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
+        "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
+        "subtitleTr": "AI Fotoğraf Stüdyosu ile en iyi kapağını seç, mesaj koçundan yanıt al ve 15 sn seslerle Meydan'a katıl.",
+        "subtitleEn": "Score your cover photos with AI Photo Studio, coach your DM replies & explore 15s Voice Pulse.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
       },
       "crossPromo": {
         "enabled": true

@@ -329,6 +329,376 @@
       box-shadow: 0 26px 60px rgba(0, 0, 0, 0.65);
     }
 
+    /* Interactive AI Coach & Daily Dilemma Playground */
+    .playground-section {
+      background:
+        linear-gradient(155deg, rgba(29, 29, 42, 0.94), rgba(16, 16, 24, 0.96) 52%, rgba(35, 22, 45, 0.92));
+      border: 1px solid rgba(245, 208, 138, 0.32);
+      border-radius: 30px;
+      padding: 30px;
+      box-shadow: 0 26px 64px rgba(0, 0, 0, 0.52);
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      position: relative;
+      overflow: hidden;
+    }
+    @media (max-width: 720px) {
+      .playground-section { padding: 20px; border-radius: 24px; }
+    }
+    .playground-sub {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 68ch;
+    }
+    .playground-grid {
+      display: grid;
+      grid-template-columns: 1.24fr 0.76fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    @media (max-width: 900px) {
+      .playground-grid { grid-template-columns: 1fr; }
+    }
+    .pg-panel {
+      background: rgba(10, 10, 15, 0.72);
+      border: 1px solid var(--glass-stroke);
+      border-radius: 24px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .pg-panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .pg-panel-tag {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(255, 75, 110, 0.16);
+      border: 1px solid rgba(255, 75, 110, 0.42);
+      color: #FF99AD;
+    }
+    .pg-panel-tag.gold {
+      background: rgba(255, 184, 0, 0.14);
+      border-color: rgba(245, 208, 138, 0.45);
+      color: var(--champagne);
+    }
+    .pg-live-dot {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #86EFAC;
+    }
+    .pg-live-dot::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+    }
+    .scenario-tabs {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    @media (max-width: 600px) {
+      .scenario-tabs { grid-template-columns: 1fr; }
+    }
+    .scenario-tab {
+      cursor: pointer;
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--glass-stroke-soft);
+      background: var(--obsidian-elevated);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      line-height: 1.35;
+      transition: all 0.18s ease;
+    }
+    .scenario-tab:hover {
+      border-color: rgba(245, 208, 138, 0.45);
+      color: var(--text);
+    }
+    .scenario-tab.active {
+      background: linear-gradient(135deg, rgba(255, 75, 110, 0.24), rgba(255, 184, 0, 0.16));
+      border-color: var(--coral);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(255, 75, 110, 0.22);
+    }
+    .dm-bubble {
+      background: var(--obsidian-surface);
+      border: 1px solid var(--glass-stroke);
+      border-left: 3px solid var(--coral);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .dm-sender {
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--champagne);
+    }
+    .dm-text {
+      font-size: 0.95rem;
+      color: var(--text);
+    }
+    .signal-box {
+      background: linear-gradient(135deg, rgba(46, 204, 113, 0.11), rgba(29, 29, 42, 0.9));
+      border: 1px solid rgba(46, 204, 113, 0.34);
+      border-radius: 16px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .signal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .signal-title {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: #A7F3D0;
+    }
+    .signal-score-pill {
+      font-size: 0.92rem;
+      font-weight: 900;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(46, 204, 113, 0.2);
+      border: 1px solid rgba(46, 204, 113, 0.55);
+      color: #86EFAC;
+    }
+    .signal-track {
+      height: 8px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .signal-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--coral), var(--gold), var(--green));
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .signal-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .signal-chips {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .signal-chip {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid var(--glass-stroke-soft);
+      color: var(--text);
+    }
+    .reply-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .reply-card {
+      background: var(--obsidian-elevated);
+      border: 1px solid var(--glass-stroke-soft);
+      border-radius: 16px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.16s ease, transform 0.16s ease;
+    }
+    .reply-card:hover {
+      border-color: rgba(245, 208, 138, 0.45);
+      transform: translateY(-1px);
+    }
+    .reply-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .reply-tone {
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .reply-tone.witty {
+      background: rgba(255, 184, 0, 0.18);
+      color: var(--champagne);
+      border: 1px solid rgba(255, 184, 0, 0.4);
+    }
+    .reply-tone.warm {
+      background: rgba(255, 75, 110, 0.18);
+      color: #FF9EB1;
+      border: 1px solid rgba(255, 75, 110, 0.42);
+    }
+    .reply-tone.direct {
+      background: rgba(0, 198, 255, 0.16);
+      color: #7DD3FC;
+      border: 1px solid rgba(0, 198, 255, 0.38);
+    }
+    .reply-copy-btn {
+      cursor: pointer;
+      border: 1px solid var(--glass-stroke-soft);
+      background: rgba(10, 10, 15, 0.65);
+      color: var(--muted);
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      transition: all 0.15s ease;
+    }
+    .reply-copy-btn:hover { color: #fff; border-color: var(--champagne); }
+    .reply-copy-btn.copied {
+      color: #86EFAC;
+      border-color: var(--green);
+      background: rgba(46, 204, 113, 0.16);
+    }
+    .reply-text {
+      font-size: 0.91rem;
+      color: var(--text);
+      line-height: 1.48;
+    }
+
+    /* A/B Dilemma Poll */
+    .poll-question {
+      font-size: 1.08rem;
+      font-weight: 800;
+      color: var(--text);
+      line-height: 1.38;
+    }
+    .poll-options {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 2px;
+    }
+    .poll-option {
+      cursor: pointer;
+      position: relative;
+      width: 100%;
+      text-align: left;
+      padding: 14px 16px;
+      border-radius: 18px;
+      border: 1px solid var(--glass-stroke);
+      background: var(--obsidian-surface);
+      color: var(--text);
+      overflow: hidden;
+      transition: border-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+    }
+    .poll-option:hover {
+      border-color: rgba(245, 208, 138, 0.6);
+      transform: translateY(-1px);
+    }
+    .poll-option.selected {
+      border-color: var(--coral);
+      box-shadow: 0 10px 26px rgba(255, 75, 110, 0.24);
+    }
+    .poll-bar-fill {
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 0%;
+      background: linear-gradient(90deg, rgba(255, 75, 110, 0.28), rgba(255, 184, 0, 0.18));
+      transition: width 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+      z-index: 0;
+    }
+    .poll-option[data-poll-choice="b"] .poll-bar-fill {
+      background: linear-gradient(90deg, rgba(155, 81, 224, 0.28), rgba(29, 155, 240, 0.2));
+    }
+    .poll-option-content {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .poll-option-label {
+      font-size: 0.92rem;
+      font-weight: 700;
+      line-height: 1.4;
+    }
+    .poll-option-pct {
+      font-size: 0.98rem;
+      font-weight: 900;
+      color: var(--champagne);
+      white-space: nowrap;
+    }
+    .poll-footer {
+      margin-top: auto;
+      padding-top: 8px;
+      border-top: 1px solid var(--glass-stroke-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
+    .poll-vote-status {
+      color: #86EFAC;
+      font-weight: 700;
+      min-height: 1.2em;
+    }
+    .playground-cta-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+      padding: 18px 22px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(255, 75, 110, 0.16), rgba(255, 184, 0, 0.10));
+      border: 1px solid rgba(255, 75, 110, 0.35);
+    }
+    .playground-cta-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .playground-cta-copy strong { font-size: 1rem; color: var(--text); }
+    .playground-cta-copy span { font-size: 0.86rem; color: var(--muted); }
+
     /* Section Headers */
     .sec-head {
       display: flex;
@@ -544,6 +914,112 @@
       </div>
       <div class="hero-shot">
         <img src="/assets/vela/phone_screenshot_1_discover.png" alt="Vela v5.0.0 Obsidian Dark-Luxe 2.0 Discover Screen" />
+      </div>
+    </section>
+
+    <!-- Interactive Web Playground: Live AI Reply Coach & Daily Dilemma Poll -->
+    <section class="playground-section" id="playground">
+      <div class="sec-head" style="margin-bottom: 0;">
+        <span class="sec-kicker" data-lang="tr">CANLI İNTERAKTİF DENEME ALANI</span>
+        <span class="sec-kicker" data-lang="en">LIVE INTERACTIVE PLAYGROUND</span>
+        <h2 data-lang="tr">Canlı AI Mesaj Koçu &amp; Günün İkilemi Deneme Alanı</h2>
+        <h2 data-lang="en">Live AI Reply Coach &amp; Daily Dilemma Playground</h2>
+        <p class="playground-sub" data-lang="tr">
+          Uygulamayı indirmeden dene: Gerçek bir DM senaryosu seçip anlık AI İlgi Sinyali ve 3 akıllı yanıt gör, ya da Günün A/B İkilemine oy ver.
+        </p>
+        <p class="playground-sub" data-lang="en">
+          Try it right here: pick a real DM scenario for an instant AI Interest Signal and 3 smart replies, or vote on today's Pulse A/B Dilemma Poll.
+        </p>
+      </div>
+
+      <div class="playground-grid">
+        <div class="pg-panel" id="aiCoachPlayground">
+          <div class="pg-panel-head">
+            <span class="pg-panel-tag">
+              <span data-lang="tr">💬 AI MESAJ &amp; RİZZ KOÇU SİMÜLATÖRÜ</span>
+              <span data-lang="en">💬 AI REPLY &amp; RIZZ COACH SIMULATOR</span>
+            </span>
+            <span class="pg-live-dot">
+              <span data-lang="tr">Anlık Analiz Aktif</span>
+              <span data-lang="en">Instant Readout Live</span>
+            </span>
+          </div>
+
+          <div class="scenario-tabs" role="tablist" aria-label="DM Scenarios">
+            <button class="scenario-tab active" type="button" data-scenario="0" id="scTab0"></button>
+            <button class="scenario-tab" type="button" data-scenario="1" id="scTab1"></button>
+            <button class="scenario-tab" type="button" data-scenario="2" id="scTab2"></button>
+          </div>
+
+          <div class="dm-bubble">
+            <span class="dm-sender" id="pgDmSender"></span>
+            <div class="dm-text" id="pgDmText"></div>
+          </div>
+
+          <div class="signal-box">
+            <div class="signal-top">
+              <span class="signal-title" id="pgSignalTitle"></span>
+              <span class="signal-score-pill" id="pgSignalPct">89%</span>
+            </div>
+            <div class="signal-track">
+              <div class="signal-fill" id="pgSignalBar"></div>
+            </div>
+            <div class="signal-meta">
+              <span id="pgSignalInsight"></span>
+              <div class="signal-chips" id="pgSignalChips"></div>
+            </div>
+          </div>
+
+          <div class="reply-list" id="pgReplyList"></div>
+        </div>
+
+        <div class="pg-panel" id="dilemmaPollPanel">
+          <div class="pg-panel-head">
+            <span class="pg-panel-tag gold">
+              <span data-lang="tr">⚡ MEYDAN • GÜNÜN İKİLEMİ</span>
+              <span data-lang="en">⚡ PULSE • DAILY DILEMMA</span>
+            </span>
+            <span style="font-size: 0.78rem; font-weight: 700; color: var(--muted);" id="pgPollTotal"></span>
+          </div>
+
+          <div class="poll-question" id="pgPollQuestion"></div>
+
+          <div class="poll-options">
+            <button class="poll-option" type="button" data-poll-choice="a" id="pgPollBtnA">
+              <div class="poll-bar-fill" id="pgPollBarA"></div>
+              <div class="poll-option-content">
+                <span class="poll-option-label" id="pgPollLabelA"></span>
+                <span class="poll-option-pct" id="pgPollPctA">63%</span>
+              </div>
+            </button>
+
+            <button class="poll-option" type="button" data-poll-choice="b" id="pgPollBtnB">
+              <div class="poll-bar-fill" id="pgPollBarB"></div>
+              <div class="poll-option-content">
+                <span class="poll-option-label" id="pgPollLabelB"></span>
+                <span class="poll-option-pct" id="pgPollPctB">37%</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="poll-footer">
+            <div class="poll-vote-status" id="pgPollStatus"></div>
+            <div id="pgPollHint"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="playground-cta-bar">
+        <div class="playground-cta-copy">
+          <strong data-lang="tr">Sohbet ekran görüntünü ve profil fotoğraflarını saniyeler içinde analiz et</strong>
+          <strong data-lang="en">Analyze your real chat screenshots &amp; profile photos in seconds</strong>
+          <span data-lang="tr">AI Fotoğraf Puanlama + Sesli Bio Sihirbazı + Canlı Mesaj Koçu sunucuda görüntü saklamadan çalışır.</span>
+          <span data-lang="en">AI Photo Rater + Voice Bio Wizard + Live Chat Coach run ephemerally with zero server photo storage.</span>
+        </div>
+        <a class="btn-primary" href="https://play.google.com/store/apps/details?id=com.melih.kivilcim" target="_blank" rel="noopener">
+          <span data-lang="tr">Kendi Ekran Görüntünü &amp; Fotoğrafını Analiz Et — Google Play'den İndir</span>
+          <span data-lang="en">Analyze Your Own Screenshot &amp; Photo — Get on Google Play</span>
+        </a>
       </div>
     </section>
 
@@ -823,6 +1299,294 @@
         banner.classList.add('visible');
       }
 
+      var activeScenarioIdx = 0;
+      var pollVotes = { a: 418, b: 247 };
+      var userPollChoice = null;
+
+      var SCENARIOS = [
+        {
+          tabTr: '☕ Kahve & Kitapçı Flörtü',
+          tabEn: '☕ Coffee & Bookshop Flirt',
+          senderTr: 'Gelen DM • Eşleşme #1',
+          senderEn: 'Incoming DM • Match #1',
+          dmTr: '“Bu yağmurda Kadıköy’de sıcak bir latte ve yarım kalan kitabım dışında hiçbir planım yok. Sen hafta sonu modunda mısın?”',
+          dmEn: '“Rainy afternoon, oat latte, and a half-finished novel in the corner. Are you even surviving this weekend without coffee?”',
+          signalPct: 89,
+          signalTitleTr: 'AI İlgi Sinyali — Yüksek Flört Potansiyeli',
+          signalTitleEn: 'AI Interest Signal — High Spark Potential',
+          insightTr: 'Açık uçlu hafta sonu sinyali: esprili davetle buluşmaya çevirmek için ideal.',
+          insightEn: 'Open-ended weekend cue — ideal moment to pivot playfully into a meetup.',
+          chipsTr: ['Açık Davet', 'Sıcak Ton'],
+          chipsEn: ['Open Invite', 'Warm Tone'],
+          replies: [
+            {
+              tone: 'witty',
+              badgeTr: 'Esprili',
+              badgeEn: 'Witty',
+              textTr: 'Kitabın sonunu spoiler vermeden tahmin edeyim mi, yoksa kahveni soğutmadan eşlik mi edeyim? ☕📖',
+              textEn: 'Should I guess your plot twist without spoilers, or grab a second cup before yours gets cold? ☕📖'
+            },
+            {
+              tone: 'warm',
+              badgeTr: 'Samimi',
+              badgeEn: 'Warm',
+              textTr: 'Yağmurlu gün ve iyi bir kitap harika ikili — şu an ne okuyorsun, gerçekten merak ettim.',
+              textEn: 'Rainy day plus a great book is undefeated — what are you reading right now, genuinely curious?'
+            },
+            {
+              tone: 'direct',
+              badgeTr: 'Net',
+              badgeEn: 'Direct',
+              textTr: 'Saat 17:00 civarı ikinci kahve için müsaitim; aynı masada kendi kitabımı açmama var mısın?',
+              textEn: 'I am free for a 5 PM espresso — want company for chapter two at that same corner table?'
+            }
+          ]
+        },
+        {
+          tabTr: '🥐 Profil Sorusu Açılışı',
+          tabEn: '🥐 Profile Prompt Hook',
+          senderTr: 'Gelen Yorumlu Beğeni • Profil Sorusu',
+          senderEn: 'Incoming Comment-Like • Profile Prompt',
+          dmTr: '“Profilindeki ‘en iyi pazar ritüeli’ cevabına bayıldım ama asıl soru şu: erken kalkanlardan mısın, geç kahvaltıcılardan mı?”',
+          dmEn: '“Your ‘best Sunday ritual’ prompt won me over — serious question though: sunrise runner or noon brunch loyalist?”',
+          signalPct: 84,
+          signalTitleTr: 'AI İlgi Sinyali — Güçlü Merak & Oyun Enerjisi',
+          signalTitleEn: 'AI Interest Signal — Strong Playful Curiosity',
+          insightTr: 'Profiline özel yorum bırakmış; hafif şakacı yanıtla ritmi yakala.',
+          insightEn: 'They engaged with your prompt directly — mirror the playful rhythm.',
+          chipsTr: ['Profil Kancası', 'Hafif İddia'],
+          chipsEn: ['Prompt Hook', 'Playful Banter'],
+          replies: [
+            {
+              tone: 'witty',
+              badgeTr: 'Esprili',
+              badgeEn: 'Witty',
+              textTr: 'Güneş doğarken alarmı erteleyip 11:30’da kahvaltıda zafer ilan edenlerdenim — puanım kaç? 🥐',
+              textEn: 'I hit snooze at sunrise and declare victory at 11:30 brunch — does that pass your vibe check? 🥐'
+            },
+            {
+              tone: 'warm',
+              badgeTr: 'Samimi',
+              badgeEn: 'Warm',
+              textTr: 'Uzun bir yürüyüşten sonra acele etmeden yapılan Pazar kahvaltısı benim için vazgeçilmez. Senin favori mekanın neresi?',
+              textEn: 'A slow walk followed by an unhurried brunch is my reset button. What is your go-to Sunday spot?'
+            },
+            {
+              tone: 'direct',
+              badgeTr: 'Net',
+              badgeEn: 'Direct',
+              textTr: 'İkisi arası mükemmel denge: bu Pazar 11’de kahvaltı + yürüyüş testine çıkalım mı?',
+              textEn: 'Best of both worlds — shall we put Sunday brunch at 11 to the test together?'
+            }
+          ]
+        },
+        {
+          tabTr: '⚡ Soğuyan Sohbeti Canlandır',
+          tabEn: '⚡ Revive a Fading Chat',
+          senderTr: 'Gelen DM • 3 Gün Sonra Dönüş',
+          senderEn: 'Incoming DM • 3-Day Comeback',
+          dmTr: '“Kusura bakma bu hafta işler aşırı yoğundu, anca nefes alabildim 😅”',
+          dmEn: '“So sorry for the slow reply — this week has been nonstop chaos 😅”',
+          signalPct: 76,
+          signalTitleTr: 'AI İlgi Sinyali — Düşük Baskılı Yeniden Kıvılcım',
+          signalTitleEn: 'AI Interest Signal — Low-Pressure Re-Spark',
+          insightTr: 'Özür dileyip geri dönmüş; sitem etmeden rahat ve kendinden emin bir kapı arala.',
+          insightEn: 'They came back apologizing — skip guilt trips and invite them effortlessly.',
+          chipsTr: ['Sıfır Baskı', 'Yeni İvme'],
+          chipsEn: ['Zero Pressure', 'Fresh Momentum'],
+          replies: [
+            {
+              tone: 'witty',
+              badgeTr: 'Esprili',
+              badgeEn: 'Witty',
+              textTr: 'Haftayı sağ atlattığına göre kutlama kahvesini hak ettin — ben mesai stresini dinlemeye hazırım ⚡',
+              textEn: 'Glad you survived the week alive — sounds like you earned a celebratory drink and zero small talk ⚡'
+            },
+            {
+              tone: 'warm',
+              badgeTr: 'Samimi',
+              badgeEn: 'Warm',
+              textTr: 'Hiç sorun değil, yoğun haftaları çok iyi bilirim. Hafta sonuna girerken biraz nefes alabildin mi?',
+              textEn: 'Totally get it, chaotic weeks happen. Have you finally had a chance to breathe today?'
+            },
+            {
+              tone: 'direct',
+              badgeTr: 'Net',
+              badgeEn: 'Direct',
+              textTr: 'Yoğunluk geçsin diye beklemiştim — yarın akşam 20 dakikalık hızlı bir kahveye ne dersin?',
+              textEn: 'Consider the chaos forgiven — how about a quick 20-minute coffee reset tomorrow evening?'
+            }
+          ]
+        }
+      ];
+
+      function copyPlaygroundText(text, btn) {
+        var isEn = currentLang === 'en';
+        var done = function () {
+          btn.classList.add('copied');
+          btn.textContent = isEn ? 'Copied ✓' : 'Kopyalandı ✓';
+          setTimeout(function () {
+            btn.classList.remove('copied');
+            btn.textContent = currentLang === 'en' ? 'Copy' : 'Kopyala';
+          }, 1600);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(done);
+        } else {
+          done();
+        }
+      }
+
+      function renderPlayground() {
+        var isEn = currentLang === 'en';
+        var sc = SCENARIOS[activeScenarioIdx] || SCENARIOS[0];
+
+        SCENARIOS.forEach(function (item, idx) {
+          var tabEl = document.getElementById('scTab' + idx);
+          if (!tabEl) return;
+          tabEl.textContent = isEn ? item.tabEn : item.tabTr;
+          tabEl.classList.toggle('active', idx === activeScenarioIdx);
+        });
+
+        var senderEl = document.getElementById('pgDmSender');
+        var dmEl = document.getElementById('pgDmText');
+        var sigTitleEl = document.getElementById('pgSignalTitle');
+        var sigPctEl = document.getElementById('pgSignalPct');
+        var sigBarEl = document.getElementById('pgSignalBar');
+        var sigInsightEl = document.getElementById('pgSignalInsight');
+        var sigChipsEl = document.getElementById('pgSignalChips');
+        var replyListEl = document.getElementById('pgReplyList');
+
+        if (senderEl) senderEl.textContent = isEn ? sc.senderEn : sc.senderTr;
+        if (dmEl) dmEl.textContent = isEn ? sc.dmEn : sc.dmTr;
+        if (sigTitleEl) sigTitleEl.textContent = isEn ? sc.signalTitleEn : sc.signalTitleTr;
+        if (sigPctEl) sigPctEl.textContent = sc.signalPct + '%';
+        if (sigBarEl) sigBarEl.style.width = sc.signalPct + '%';
+        if (sigInsightEl) sigInsightEl.textContent = isEn ? sc.insightEn : sc.insightTr;
+
+        if (sigChipsEl) {
+          sigChipsEl.innerHTML = '';
+          (isEn ? sc.chipsEn : sc.chipsTr).forEach(function (label) {
+            var span = document.createElement('span');
+            span.className = 'signal-chip';
+            span.textContent = label;
+            sigChipsEl.appendChild(span);
+          });
+        }
+
+        if (replyListEl) {
+          replyListEl.innerHTML = '';
+          sc.replies.forEach(function (rep) {
+            var card = document.createElement('div');
+            card.className = 'reply-card';
+
+            var top = document.createElement('div');
+            top.className = 'reply-top';
+
+            var badge = document.createElement('span');
+            badge.className = 'reply-tone ' + rep.tone;
+            badge.textContent = isEn ? rep.badgeEn : rep.badgeTr;
+
+            var copyBtn = document.createElement('button');
+            copyBtn.type = 'button';
+            copyBtn.className = 'reply-copy-btn';
+            copyBtn.textContent = isEn ? 'Copy' : 'Kopyala';
+            var replyContent = isEn ? rep.textEn : rep.textTr;
+            copyBtn.addEventListener('click', function () {
+              copyPlaygroundText(replyContent, copyBtn);
+            });
+
+            top.appendChild(badge);
+            top.appendChild(copyBtn);
+
+            var body = document.createElement('div');
+            body.className = 'reply-text';
+            body.textContent = replyContent;
+
+            card.appendChild(top);
+            card.appendChild(body);
+            replyListEl.appendChild(card);
+          });
+        }
+
+        // Render A/B Dilemma Poll with smooth bar transitions
+        var totalVotes = pollVotes.a + pollVotes.b;
+        var pctA = Math.round((pollVotes.a / totalVotes) * 100);
+        var pctB = 100 - pctA;
+
+        var totalEl = document.getElementById('pgPollTotal');
+        var qEl = document.getElementById('pgPollQuestion');
+        var labelA = document.getElementById('pgPollLabelA');
+        var labelB = document.getElementById('pgPollLabelB');
+        var pctAEl = document.getElementById('pgPollPctA');
+        var pctBEl = document.getElementById('pgPollPctB');
+        var barA = document.getElementById('pgPollBarA');
+        var barB = document.getElementById('pgPollBarB');
+        var btnA = document.getElementById('pgPollBtnA');
+        var btnB = document.getElementById('pgPollBtnB');
+        var statusEl = document.getElementById('pgPollStatus');
+        var hintEl = document.getElementById('pgPollHint');
+
+        if (totalEl) totalEl.textContent = totalVotes + (isEn ? ' votes' : ' oy');
+        if (qEl) {
+          qEl.textContent = isEn
+            ? 'Which first-date vibe sparks stronger chemistry?'
+            : 'İlk buluşmada hangisi daha çekici bir başlangıç?';
+        }
+        if (labelA) {
+          labelA.textContent = (userPollChoice === 'a' ? '✓ ' : '') + (isEn
+            ? '🎙️ Spontaneous coffee sparked by a 15s voice note'
+            : '🎙️ 15 sn sesli notla spontane akşamüstü kahvesi');
+        }
+        if (labelB) {
+          labelB.textContent = (userPollChoice === 'b' ? '✓ ' : '') + (isEn
+            ? '🌙 Planned dinner & golden-hour walk'
+            : '🌙 Planlı akşam yemeği & gün batımı yürüyüşü');
+        }
+        if (pctAEl) pctAEl.textContent = pctA + '%';
+        if (pctBEl) pctBEl.textContent = pctB + '%';
+        if (barA) barA.style.width = pctA + '%';
+        if (barB) barB.style.width = pctB + '%';
+        if (btnA) btnA.classList.toggle('selected', userPollChoice === 'a');
+        if (btnB) btnB.classList.toggle('selected', userPollChoice === 'b');
+
+        if (statusEl) {
+          if (userPollChoice) {
+            statusEl.textContent = isEn
+              ? 'Vote counted! Launch your own A/B dilemma inside Vela Pulse.'
+              : 'Oyun kaydedildi! Vela Meydan’da kendi A/B anketini başlat.';
+          } else {
+            statusEl.textContent = '';
+          }
+        }
+        if (hintEl) {
+          hintEl.textContent = isEn
+            ? 'Tap either option above to cast your live Pulse vote and compare.'
+            : 'Canlı Meydan oyunu vermek ve sonucu görmek için bir seçeneğe dokun.';
+        }
+      }
+
+      document.querySelectorAll('.scenario-tab').forEach(function (tabBtn) {
+        tabBtn.addEventListener('click', function () {
+          var idx = parseInt(tabBtn.getAttribute('data-scenario') || '0', 10);
+          activeScenarioIdx = isNaN(idx) ? 0 : idx;
+          renderPlayground();
+        });
+      });
+
+      document.querySelectorAll('.poll-option').forEach(function (pollBtn) {
+        pollBtn.addEventListener('click', function () {
+          var choice = pollBtn.getAttribute('data-poll-choice');
+          if (choice !== 'a' && choice !== 'b') return;
+          if (userPollChoice === choice) return;
+          if (userPollChoice === 'a') pollVotes.a = Math.max(0, pollVotes.a - 1);
+          if (userPollChoice === 'b') pollVotes.b = Math.max(0, pollVotes.b - 1);
+          pollVotes[choice] += 1;
+          userPollChoice = choice;
+          renderPlayground();
+        });
+      });
+
       window.setLang = function (l) {
         currentLang = l === 'en' ? 'en' : 'tr';
         document.documentElement.lang = currentLang;
@@ -832,6 +1596,7 @@
         if (btnTr) btnTr.classList.toggle('active', currentLang === 'tr');
         if (btnEn) btnEn.classList.toggle('active', currentLang === 'en');
         renderDeepLinkBanner();
+        renderPlayground();
       };
 
       var params = new URLSearchParams(window.location.search);
