@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T12:15:07.313Z",
+  "updatedAt": "2026-12-10T13:52:14.631Z",
   "studioCatalog": [
     {
       "id": "seri",
       "packageName": "com.melihdokuzlar.seri",
       "nameTr": "Seri: Alışkanlık & Odak Takibi",
       "nameEn": "Seri: Habit Tracker & Focus",
-      "taglineTr": "Günlük seri zinciri, Pomodoro odak sayacı ve detaylı istatistikler.",
-      "taglineEn": "Daily habit streaks, Pomodoro focus timer and progress analytics.",
+      "taglineTr": "Ücretsiz 70 günlük ana ekran widgetı, Pomodoro odak sayacı ve tek dokunuş rutin paketleri.",
+      "taglineEn": "Free 70-day home screen grid widget, Pomodoro focus timer and 1-tap routine packs.",
       "badgeTr": "Alışkanlık",
       "badgeEn": "Habits",
       "iconEmoji": "🔥",
-      "accentColor": "#7C5CFF",
+      "accentColor": "#F97316",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri",
       "isLive": true
     },
@@ -127,14 +127,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_vela_v4_2026_12",
-        "titleTr": "Vela (18+): Sesli Tanışma, Meydan & AI Koç",
-        "titleEn": "Vela (18+): Voice Dating, Pulse & AI Coach",
-        "subtitleTr": "15 sn sesli tanıtımlar, canlı Meydan anketleri ve kişisel AI sohbet koçuyla doğrulanmış yetişkinlerle tanış.",
-        "subtitleEn": "Meet verified adults (18+) with 15s voice intros, live Pulse polls, and your personal AI profile & chat coach.",
+        "id": "crosspromo_seri_v62_widget_2026_12",
+        "titleTr": "Seri: Ücretsiz 70 Günlük Widget & Odak",
+        "titleEn": "Seri: Free 70-Day Habit Widget & Pomodoro",
+        "subtitleTr": "Ana ekranına ücretsiz 70 günlük alışkanlık haritası sabitle, Pomodoro ile alışkanlıklarını otomatik tamamla.",
+        "subtitleEn": "Pin a free 70-day grid widget to your home screen and auto-complete habits with the Pomodoro timer.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
       },
       "crossPromo": {
         "enabled": true
@@ -170,14 +170,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_vela_v5_lumiawalls_2026_12",
-        "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
-        "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
-        "subtitleTr": "Fotoğrafını AI ile sırala, DM ekran görüntüsüne anlık yanıt al, 15 sn sesli profiller & Meydan'ı keşfet.",
-        "subtitleEn": "Rank your best photos with AI, get instant DM reply ideas, hear 15s voice intros & join Voice Pulse.",
+        "id": "crosspromo_seri_v62_widget_2026_12",
+        "titleTr": "Seri: Ücretsiz 70 Günlük Widget & Odak",
+        "titleEn": "Seri: Free 70-Day Habit Widget & Pomodoro",
+        "subtitleTr": "Ana ekranına ücretsiz 70 günlük alışkanlık haritası sabitle, Pomodoro ile alışkanlıklarını otomatik tamamla.",
+        "subtitleEn": "Pin a free 70-day grid widget to your home screen and auto-complete habits with the Pomodoro timer.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
       },
       "crossPromo": {
         "enabled": true
@@ -193,11 +193,11 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_seri_2026_12",
-        "titleTr": "Seri: Alışkanlık & Odak Takibi",
-        "titleEn": "Seri: Habit & Focus Timer",
-        "subtitleTr": "Günlük seri zinciri, Pomodoro odak sayacı ve temiz istatistiklerle düzenini koru.",
-        "subtitleEn": "Build daily habit streaks with a calm Pomodoro focus timer and clear progress analytics.",
+        "id": "crosspromo_seri_v62_widget_2026_12",
+        "titleTr": "Seri: Ücretsiz 70 Günlük Widget & Odak",
+        "titleEn": "Seri: Free 70-Day Habit Widget & Pomodoro",
+        "subtitleTr": "Ana ekranına ücretsiz 70 günlük alışkanlık haritası sabitle, Pomodoro ile alışkanlıklarını otomatik tamamla.",
+        "subtitleEn": "Pin a free 70-day grid widget to your home screen and auto-complete habits with the Pomodoro timer.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
         "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
@@ -267,18 +267,18 @@
       }
     },
     "com.melihdokuzlar.seri": {
-      "latestVersionCode": 20,
-      "latestVersionName": "5.4.0",
+      "latestVersionCode": 24,
+      "latestVersionName": "6.1.1",
       "minSupportedVersionCode": 1,
-      "pendingVersionCode": 21,
-      "pendingVersionName": "5.5.0",
+      "pendingVersionCode": 25,
+      "pendingVersionName": "6.2.0",
       "ads": {
         "enabled": true,
         "interstitialEveryN": 3,
         "interstitialCooldownSec": 180
       },
       "promoBanner": {
-        "enabled": true,
+        "enabled": false,
         "id": "crosspromo_vela_v5_seri_2026_12",
         "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
         "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
@@ -370,14 +370,14 @@
       },
       "promoBanner": {
         "enabled": true,
-        "id": "crosspromo_vela_v5_wallify_2026_12",
-        "titleTr": "Vela (18+): AI Fotoğraf & Mesaj Koçu + Sesli Meydan",
-        "titleEn": "Vela (18+): AI Chat & Photo Coach + Voice Pulse",
-        "subtitleTr": "AI Fotoğraf Stüdyosu ile en iyi kapağını seç, mesaj koçundan yanıt al ve 15 sn seslerle Meydan'a katıl.",
-        "subtitleEn": "Score your cover photos with AI Photo Studio, coach your DM replies & explore 15s Voice Pulse.",
+        "id": "crosspromo_seri_v62_widget_2026_12",
+        "titleTr": "Seri: Ücretsiz 70 Günlük Widget & Odak",
+        "titleEn": "Seri: Free 70-Day Habit Widget & Pomodoro",
+        "subtitleTr": "Ana ekranına ücretsiz 70 günlük alışkanlık haritası sabitle, Pomodoro ile alışkanlıklarını otomatik tamamla.",
+        "subtitleEn": "Pin a free 70-day grid widget to your home screen and auto-complete habits with the Pomodoro timer.",
         "ctaTextTr": "Google Play'de Aç",
         "ctaTextEn": "View on Google Play",
-        "targetUrl": "https://play.google.com/store/apps/details?id=com.melih.kivilcim"
+        "targetUrl": "https://play.google.com/store/apps/details?id=com.melihdokuzlar.seri"
       },
       "crossPromo": {
         "enabled": true
