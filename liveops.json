@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T13:52:14.631Z",
+  "updatedAt": "2026-12-10T14:28:13.212Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -352,8 +352,8 @@
       "crossPromo": {
         "enabled": true
       },
-      "pendingVersionCode": 13,
-      "pendingVersionName": "5.0.1"
+      "pendingVersionCode": 14,
+      "pendingVersionName": "5.0.2"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
