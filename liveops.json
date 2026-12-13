@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T14:28:13.212Z",
+  "updatedAt": "2026-12-13T16:36:36.228Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -85,20 +85,6 @@
       "accentColor": "#EF4444",
       "storeUrl": "https://play.google.com/store/apps/details?id=com.gotikgames.kizilkatedral",
       "isLive": true
-    },
-    {
-      "id": "kuryerota",
-      "packageName": "com.kuryerota.app",
-      "nameTr": "Kurye Rota: Paket & Navigasyon",
-      "nameEn": "Kurye Rota: Courier & Route",
-      "taglineTr": "Akıllı adres ayrıştırma, rota optimizasyonu ve teslimat kasa takibi.",
-      "taglineEn": "Smart address parsing, route optimization and cash tracking.",
-      "badgeTr": "Yakında",
-      "badgeEn": "Coming Soon",
-      "iconEmoji": "🛵",
-      "accentColor": "#10B981",
-      "storeUrl": "https://play.google.com/store/apps/details?id=com.kuryerota.app",
-      "isLive": false
     },
     {
       "id": "kivilcim",
@@ -292,29 +278,6 @@
         "enabled": true
       }
     },
-    "com.kuryerota.app": {
-      "latestVersionCode": 2,
-      "minSupportedVersionCode": 1,
-      "ads": {
-        "enabled": true,
-        "interstitialEveryN": 4,
-        "interstitialCooldownSec": 180
-      },
-      "promoBanner": {
-        "enabled": false,
-        "id": "welcome_2026",
-        "titleTr": "",
-        "titleEn": "",
-        "subtitleTr": "",
-        "subtitleEn": "",
-        "ctaTextTr": "İncele",
-        "ctaTextEn": "Explore",
-        "targetUrl": ""
-      },
-      "crossPromo": {
-        "enabled": true
-      }
-    },
     "com.melih.kivilcim": {
       "latestVersionCode": 12,
       "latestVersionName": "5.0.0",
@@ -352,8 +315,8 @@
       "crossPromo": {
         "enabled": true
       },
-      "pendingVersionCode": 14,
-      "pendingVersionName": "5.0.2"
+      "pendingVersionCode": 16,
+      "pendingVersionName": "5.1.1"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
