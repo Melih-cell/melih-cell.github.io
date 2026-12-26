@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T21:00:00.000Z",
+  "updatedAt": "2026-12-26T22:35:00.000Z",
   "studioCatalog": [
     {
       "id": "seri",
@@ -193,7 +193,9 @@
       "crossPromo": {
         "enabled": true
       },
-      "latestVersionName": "2.2.0"
+      "latestVersionName": "2.2.0",
+      "pendingVersionCode": 13,
+      "pendingVersionName": "2.3.0"
     },
     "com.gotikgames.kizilkatedral": {
       "latestVersionCode": 4,
@@ -317,8 +319,8 @@
       "crossPromo": {
         "enabled": true
       },
-      "pendingVersionCode": 18,
-      "pendingVersionName": "5.3.0"
+      "pendingVersionCode": 19,
+      "pendingVersionName": "5.3.1"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
