@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T16:36:36.228Z",
+  "updatedAt": "2026-12-26T21:00:00.000Z",
   "studioCatalog": [
     {
       "id": "seri",
       "packageName": "com.melihdokuzlar.seri",
       "nameTr": "Seri: Alışkanlık & Odak Takibi",
       "nameEn": "Seri: Habit Tracker & Focus",
-      "taglineTr": "Ücretsiz 70 günlük ana ekran widgetı, Pomodoro odak sayacı ve tek dokunuş rutin paketleri.",
-      "taglineEn": "Free 70-day home screen grid widget, Pomodoro focus timer and 1-tap routine packs.",
+      "taglineTr": "Ücretsiz 70 günlük ana ekran widgetı, ortam sesli Pomodoro odak sayacı (yağmur, kütüphane, lo-fi) ve tek dokunuş rutin paketleri.",
+      "taglineEn": "Free 70-day home screen grid widget, ambient-sound Pomodoro focus timer (rain, library, lo-fi) and 1-tap routine packs.",
       "badgeTr": "Alışkanlık",
       "badgeEn": "Habits",
       "iconEmoji": "🔥",
@@ -21,8 +21,8 @@
       "packageName": "com.melih.snapmind",
       "nameTr": "SnapMind: Ekran Görüntüsü & OCR",
       "nameEn": "SnapMind: Image to Text & OCR",
-      "taglineTr": "Cihaz içi akıllı OCR, IBAN/tarih yakalama, hatırlatıcı ve şifreli kasa.",
-      "taglineEn": "On-device ML Kit OCR screenshot organizer, smart reminders & secure vault.",
+      "taglineTr": "Cihaz içi akıllı OCR, çevrimdışı semantik arama, 4 sınıflı belge ayrıştırma (fiş, fatura, IBAN, rezervasyon) ve şifreli kasa.",
+      "taglineEn": "On-device ML Kit OCR, offline semantic search, 4-class document classifier (receipt, invoice, IBAN, reservation) & secure vault.",
       "badgeTr": "Üretkenlik",
       "badgeEn": "Productivity",
       "iconEmoji": "🧠",
@@ -35,8 +35,8 @@
       "packageName": "com.velocestudio.wallify",
       "nameTr": "Wallify Studio: 4K & 3D Duvar Kağıtları",
       "nameEn": "Wallify Studio: 4K & 3D Wallpapers",
-      "taglineTr": "Editoryal 9:16 4K koleksiyonlar, Rehberli AI Stüdyo, 3D Jiroskop Paralaks ve ekran çiftleri.",
-      "taglineEn": "Editorial 9:16 4K packs, Guided AI Studio, 3D Gyro Parallax & matched screen pairs.",
+      "taglineTr": "Editoryal 9:16 4K AMOLED koleksiyonlar, Rehberli AI Stüdyo, 3D Jiroskop Paralaks ve eşleşen ekran çiftleri.",
+      "taglineEn": "Editorial 9:16 4K AMOLED packs, Guided AI Studio, 3D Gyro Parallax & matched screen pairs.",
       "badgeTr": "Duvar Kağıdı",
       "badgeEn": "Wallpapers",
       "iconEmoji": "🖼️",
@@ -49,8 +49,8 @@
       "packageName": "com.melih.lumiawalls",
       "nameTr": "LumiaWalls 4K: AMOLED Stüdyo",
       "nameEn": "LumiaWalls 4K: AMOLED Studio",
-      "taglineTr": "Gerçek siyah AMOLED, 4K & 8K özel duvar kağıtları ve stüdyo editörü.",
-      "taglineEn": "True-black AMOLED, 4K & 8K custom wallpapers and personal studio.",
+      "taglineTr": "Gerçek siyah AMOLED, 3D Derinlik Saati paralaks sahneleri, Canlı AMOLED video döngüleri ve AI Mix Laboratuvarı.",
+      "taglineEn": "True-black AMOLED, 3D Depth-Clock parallax scenes, Live AMOLED video loops and AI Mix Lab.",
       "badgeTr": "Kişiselleştirme",
       "badgeEn": "Personalization",
       "iconEmoji": "💎",
@@ -63,8 +63,8 @@
       "packageName": "com.melih.bilgiarenasi",
       "nameTr": "Bilgi Arenası: Bilgi Yarışması",
       "nameEn": "Bilgi Arenası: Trivia Leagues",
-      "taglineTr": "18 kategoride 4.300+ soru, 12 katlı Bilgi Kulesi, düellolar ve lig kupaları.",
-      "taglineEn": "4,300+ trivia questions across 18 categories, 12-floor tower & leagues.",
+      "taglineTr": "18 kategoride 4.300+ Türkçe/İngilizce soru, sezonluk OTA paketleri, 12 katlı Bilgi Kulesi, düellolar ve lig kupaları.",
+      "taglineEn": "4,300+ TR/EN trivia questions across 18 categories, seasonal OTA packs, 12-floor tower & leagues.",
       "badgeTr": "Bilgi Oyunu",
       "badgeEn": "Trivia Game",
       "iconEmoji": "🏆",
@@ -77,8 +77,8 @@
       "packageName": "com.gotikgames.kizilkatedral",
       "nameTr": "Kızıl Katedral: Aksiyon RPG",
       "nameEn": "Crimson Cathedral: Action RPG",
-      "taglineTr": "Gotik 2D Soulslike aksiyon, zorlu boss savaşları ve zindan keşfi.",
-      "taglineEn": "Dark gothic 2D Soulslike action RPG with intense boss encounters.",
+      "taglineTr": "Gotik 2D Soulslike aksiyon, URP 2D normal haritalı aydınlatma, zorlu boss savaşları ve özel boss müzikleri.",
+      "taglineEn": "Dark gothic 2D Soulslike action RPG with URP 2D normal-mapped lighting, intense boss encounters and original soundtrack.",
       "badgeTr": "Aksiyon RPG",
       "badgeEn": "Action RPG",
       "iconEmoji": "⚔️",
@@ -91,8 +91,8 @@
       "packageName": "com.melih.kivilcim",
       "nameTr": "Vela: Sesli Tanışma, Meydan & AI Koç",
       "nameEn": "Vela: Voice Dating, Pulse & AI Coach",
-      "taglineTr": "15 sn sesli tanıtımlar, canlı Meydan anketleri, AI Profil & Sohbet Koçu ve doğrulanmış 18+ profiller.",
-      "taglineEn": "15s voice intros, live Pulse polls & sparks, personal AI Profile & Chat Coach, and verified 18+ profiles.",
+      "taglineTr": "Gürültü temizlemeli 15 sn sesli tanıtımlar, canlı Meydan anketleri, AI Profil & Sohbet Koçu ve doğrulanmış 18+ profiller.",
+      "taglineEn": "Noise-filtered 15s voice intros, live Pulse polls & sparks, personal AI Profile & Chat Coach, and verified 18+ profiles.",
       "badgeTr": "Sosyal & Tanışma",
       "badgeEn": "Social & Dating",
       "iconEmoji": "💘",
@@ -167,7 +167,9 @@
       },
       "crossPromo": {
         "enabled": true
-      }
+      },
+      "pendingVersionCode": 17,
+      "pendingVersionName": "2.0.0"
     },
     "com.melih.bilgiarenasi": {
       "latestVersionCode": 12,
@@ -315,8 +317,8 @@
       "crossPromo": {
         "enabled": true
       },
-      "pendingVersionCode": 16,
-      "pendingVersionName": "5.1.1"
+      "pendingVersionCode": 18,
+      "pendingVersionName": "5.3.0"
     },
     "com.velocestudio.wallify": {
       "latestVersionCode": 2,
